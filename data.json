@@ -1,12 +1,474 @@
 {
-  "last_updated": 1796140054,
+  "last_updated": 1796218292,
   "items": [
     {
-      "title": "Canada may take some public services offline following AI-powered hacks on government departments",
-      "link": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
+      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
       "source": "TECHCRUNCH",
       "category": "tech",
-      "timestamp": 1796138304
+      "timestamp": 1796216510
+    },
+    {
+      "title": "You can now hail a robotaxi through Uber in Las Vegas",
+      "link": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1796216422
+    },
+    {
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796216400
+    },
+    {
+      "title": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
+      "link": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796216400
+    },
+    {
+      "title": "Motional goes driverless in Las Vegas",
+      "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796216400
+    },
+    {
+      "title": "Can Russia make a lunar comeback in 2028? What to know about the Luna-26 moon mission",
+      "link": "https://www.space.com/astronomy/moon/can-russia-make-a-lunar-comeback-in-2028-what-to-know-about-the-luna-26-moon-mission",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1796216400
+    },
+    {
+      "title": "The Milky Way appears to stare back at Earth in a stunning cosmic illusion",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129061045.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1796216302
+    },
+    {
+      "title": "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1796215202
+    },
+    {
+      "title": "Do adults need a measles booster vaccine? It's complicated.",
+      "link": "https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1796212802
+    },
+    {
+      "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1796212679
+    },
+    {
+      "title": "China just tested a mysterious satellite-smashing weapon in Earth orbit: report",
+      "link": "https://www.space.com/space-exploration/satellites/china-just-tested-a-mysterious-satellite-smashing-weapon-in-earth-orbit-report",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1796209200
+    },
+    {
+      "title": "GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs To Get Them",
+      "link": "https://www.ign.com/articles/gta-6-players-attack-npcs-for-clear-glasses",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796198400
+    },
+    {
+      "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
+      "link": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796194800
+    },
+    {
+      "title": "Watch live: Europe unveils Gaia space telescope's largest 'goldmine of cosmic data' today",
+      "link": "https://www.space.com/astronomy/watch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1796187900
+    },
+    {
+      "title": "NASA captures a restless Russian volcano rising above a sea of clouds",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129061042.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1796186275
+    },
+    {
+      "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1796181923
+    },
+    {
+      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Timberwolves-Blazers, Louisville-Texas, NBA on Tuesday",
+      "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-timberwolves-blazers-louisville-texas-nba-tuesday/",
+      "source": "CBSSPORTS",
+      "category": "nba",
+      "timestamp": 1796170795
+    },
+    {
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796168758
+    },
+    {
+      "title": "Knicks vs. Bulls odds, prediction, NBA picks, start time: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
+      "link": "https://www.cbssports.com/prediction/news/knicks-vs-bulls-odds-prediction-nba-picks-start-time-use-kalshi-promo-code-cbssports55-for-55-bonus/",
+      "source": "CBSSPORTS",
+      "category": "nba",
+      "timestamp": 1796168425
+    },
+    {
+      "title": "Invincible VS Has a Hilariously Messed Up Parody of Gwen Stacy's Spider-Man Death Scene",
+      "link": "https://www.ign.com/articles/invincible-vs-has-a-hilariously-messed-up-parody-of-gwen-stacys-spider-man-death-scene",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796168235
+    },
+    {
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796167516
+    },
+    {
+      "title": "Tariffs and taxes push battery prices up, but maybe not for long",
+      "link": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796166000
+    },
+    {
+      "title": "FAA's root-cause analysis of nationwide ground stop may neglect bigger problem",
+      "link": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1796165468
+    },
+    {
+      "title": "Today's top games to watch, best bets, odds: Raptors vs. Rockets, Texas vs. Louisville and more",
+      "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-raptors-vs-rockets-texas-vs-louisville-and-more/",
+      "source": "CBSSPORTS",
+      "category": "nba",
+      "timestamp": 1796165273
+    },
+    {
+      "title": "'Slopaganda' Is Oxford's Word of the Year",
+      "link": "https://www.ign.com/articles/slopaganda-is-oxfords-word-of-the-year",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796164619
+    },
+    {
+      "title": "Every BioShock Game Is Coming to Xbox Game Pass This Month",
+      "link": "https://www.ign.com/articles/every-bioshock-game-is-coming-to-xbox-game-pass-this-month",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796164050
+    },
+    {
+      "title": "Robert Pattinson is the new James Bond, and we think it's high time that 007 went back to space with a 'Moonraker' reboot",
+      "link": "https://www.space.com/entertainment/space-movies-shows/robert-pattinson-is-the-new-james-bond-and-we-think-its-high-time-that-007-went-back-to-space-with-a-moonraker-reboot",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1796162400
+    },
+    {
+      "title": "GTA 6 Is So Realistic That It's Leaving Real-Life Experts in Awe Over Details Like Radio Towers and Rock Formations",
+      "link": "https://www.ign.com/articles/gta-6-is-so-realistic-that-its-leaving-real-life-experts-in-awe-over-details-like-radio-towers-and-rock-formations",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796161820
+    },
+    {
+      "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
+      "link": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796160868
+    },
+    {
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796160672
+    },
+    {
+      "title": "German company sets its sights on super heavy rocket after historic launch",
+      "link": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1796160093
+    },
+    {
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796160089
+    },
+    {
+      "title": "Xerox printers’ QR codes send UK users to Chinese porn",
+      "link": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1796159404
+    },
+    {
+      "title": "Making cement in seconds just needs a really big microwave",
+      "link": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1796158878
+    },
+    {
+      "title": "The heart of Starmind: NVIDIA announces new computing platform for SpaceX AI satellites",
+      "link": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1796158800
+    },
+    {
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796158204
+    },
+    {
+      "title": "Rappers Who Play GTA 6's Real Dimez Throw Party Dedicated to Their Characters",
+      "link": "https://www.ign.com/articles/rappers-who-play-gta-6s-real-dimez-throw-party-dedicated-to-their-characters",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796157411
+    },
+    {
+      "title": "Police Department Reports Drop in Crime-Related Calls Following GTA 6 Release",
+      "link": "https://www.ign.com/articles/police-department-reports-drop-in-crime-related-calls-following-gta-6-release",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796156967
+    },
+    {
+      "title": "Doja Cat Stars in New PS5 Ad Packed With PlayStation Easter Eggs",
+      "link": "https://www.ign.com/articles/doja-cat-stars-in-new-ps5-ad-packed-with-playstation-easter-eggs",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796156346
+    },
+    {
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796156183
+    },
+    {
+      "title": "Meta’s Muse Charm is officially on sale",
+      "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796155878
+    },
+    {
+      "title": "Avengers: Doomsday Will Give Steve Rogers a Massive Power Up Courtesy of Thor's Odinforce Ability",
+      "link": "https://www.ign.com/articles/avengers-doomsday-will-give-steve-rogers-a-massive-power-up-courtesy-of-thors-odinforce-ability",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796155246
+    },
+    {
+      "title": "Meet Spectrum Super Heavy: Isar Aerospace announces powerful new reusable rocket",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/meet-spectrum-super-heavy-isar-aerospace-announces-powerful-new-reusable-rocket",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1796155200
+    },
+    {
+      "title": "AI data startup Eon raises $250M at $7B valuation",
+      "link": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796153932
+    },
+    {
+      "title": "On this day in space! Dec. 1, 2013: China launches its 1st moon rover Yutu on Chang'e-3 lunar landing mission",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-1-2026",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1796153371
+    },
+    {
+      "title": "Two New Dire Wolf Puppies Are Born as Biotech Company Colossal Continues Its Efforts to Resurrect Extinct Species",
+      "link": "https://www.ign.com/articles/two-new-dire-wolf-puppies-are-born-as-biotech-company-colossal-continues-its-efforts-to-resurrect-extinct-species",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796152898
+    },
+    {
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1796152628
+    },
+    {
+      "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
+      "link": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1796151641
+    },
+    {
+      "title": "Venus dazzles and Mars doubles in brightness — Don't miss December's planetary show",
+      "link": "https://www.space.com/stargazing/venus-dazzles-and-mars-doubles-in-brightness-dont-miss-decembers-planetary-show",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1796151600
+    },
+    {
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796151565
+    },
+    {
+      "title": "There Might Be Hope for Arkane's Blade After All, as Xbox Nears Deal",
+      "link": "https://www.ign.com/articles/there-might-be-hope-for-arkanes-blade-after-all-as-xbox-nears-deal",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796151249
+    },
+    {
+      "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
+      "link": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1796150454
+    },
+    {
+      "title": "Best Buy confirms Blu-ray discs are returning to most of its stores",
+      "link": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1796149804
+    },
+    {
+      "title": "Behold, the trailer for Amazon MGM's live-action Voltron",
+      "link": "https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1796148441
+    },
+    {
+      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Knicks vs Bulls, Syracuse vs Oklahoma on Tuesday",
+      "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-knicks-vs-bulls-syracuse-vs-oklahoma-tuesday/",
+      "source": "CBSSPORTS",
+      "category": "nba",
+      "timestamp": 1796147825
+    },
+    {
+      "title": "Use DraftKings promo code to get $150 bonus bets for Knicks vs. Bulls, Duke vs. Florida, NBA betting Tuesday",
+      "link": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-knicks-vs-bulls-duke-vs-florida-nba-betting-tuesday/",
+      "source": "CBSSPORTS",
+      "category": "nba",
+      "timestamp": 1796147561
+    },
+    {
+      "title": "RFK Jr. announces MAHA mom will take over at FDA as acting commissioner",
+      "link": "https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1796146376
+    },
+    {
+      "title": "Luka Dončić has gone ice cold, and now the Lakers say he's being officiated with 'football rules'",
+      "link": "https://www.cbssports.com/nba/news/luka-doncic-ice-cold-officiating-football-rules-lakers/",
+      "source": "CBSSPORTS",
+      "category": "nba",
+      "timestamp": 1796145620
+    },
+    {
+      "title": "Hollywood Legend Michael Caine Dies Aged 93",
+      "link": "https://www.ign.com/articles/hollywood-legend-michael-caine-dies-aged-93",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796144567
+    },
+    {
+      "title": "Does dark matter leave 'fingerprints' that could reveal the universe's hidden physics?",
+      "link": "https://www.space.com/astronomy/dark-universe/does-dark-matter-leave-fingerprints-that-could-reveal-the-universes-hidden-physics",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1796144400
+    },
+    {
+      "title": "There Is No GTA 6 Graphics Downgrade, Tech Experts Say — It's Just Cloudy",
+      "link": "https://www.ign.com/articles/there-is-no-gta-6-graphics-downgrade-tech-experts-say-its-just-cloudy",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796143694
+    },
+    {
+      "title": "NBA Bracketology: Projecting the full 20-team postseason field as the Thunder, Cavaliers look lost",
+      "link": "https://www.cbssports.com/nba/news/nba-bracketology-projecting-full-20-team-postseason-field-dec-1/",
+      "source": "CBSSPORTS",
+      "category": "nba",
+      "timestamp": 1796143102
+    },
+    {
+      "title": "Netflix Releases First Trailer for Robert Pattinson, Denzel Washington Heist Movie Which Feels Perfectly Timed After GTA 6",
+      "link": "https://www.ign.com/articles/netflix-releases-first-trailer-for-robert-pattinson-denzel-washington-heist-movie-which-feels-perfectly-timed-after-gta-6",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796142397
+    },
+    {
+      "title": "After Multiple Delays and 14 Years of Development, Skyblivion Team Says the Fan-Made Remaster Will Be Ready Early 2027",
+      "link": "https://www.ign.com/articles/skyblivion-delay-new-release-date-2027",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796141974
+    },
+    {
+      "title": "2026 NBA betting promos: Get almost $4,000 in bonuses from top online betting apps, sportsbooks for Dec. 1",
+      "link": "https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-in-bonuses-from-top-online-betting-apps-sportsbooks-dec-1/",
+      "source": "CBSSPORTS",
+      "category": "nba",
+      "timestamp": 1796141699
+    },
+    {
+      "title": "NBA Rookie Rankings: Darius Acuff Jr. skyrockets to No. 1, AJ Dybantsa moves up",
+      "link": "https://www.cbssports.com/nba/news/nba-rookie-rankings-dec-1-darius-acuff-jr-yaxel-lendeborg-cameron-boozer-aj-dybantsa-darryn-peterson/",
+      "source": "CBSSPORTS",
+      "category": "nba",
+      "timestamp": 1796141262
+    },
+    {
+      "title": "World of Warcraft Gets a Roguelite Game Mode Today",
+      "link": "https://www.ign.com/articles/world-of-warcraft-gets-a-roguelite-game-mode-today",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796141140
     },
     {
       "title": "Is accountability coming for Trump administration's war on science?",
@@ -16,60 +478,11 @@
       "timestamp": 1796138084
     },
     {
-      "title": "Huang defends China chip strategy, denies national security violations",
-      "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796137822
-    },
-    {
-      "title": "LEGO Dune: Shai-Hulud - Sandworm of Arrakis Is Up for Preorder",
-      "link": "https://www.ign.com/articles/lego-dune-shai-hulud-sandworm-of-arrakis-is-up-for-preorder",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1796137631
-    },
-    {
-      "title": "Threads now lets users propose and vote on new communities, adds recommendations",
-      "link": "https://techcrunch.com/2026/12/01/threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796137200
-    },
-    {
       "title": "Galaxies collide in a heart-shaped meet cute | Space photo of the day for Dec. 1, 2026",
       "link": "https://www.space.com/astronomy/galaxies/galaxies-collide-in-a-heart-shaped-meet-cute-space-photo-of-the-day-for-dec-1-2026",
       "source": "SPACE",
       "category": "space",
       "timestamp": 1796137200
-    },
-    {
-      "title": "NBA Bracketology: Projecting the full 20-team postseason field as the Thunder, Cavaliers look lost",
-      "link": "https://www.cbssports.com/nba/news/nba-bracketology-projecting-full-20-team-postseason-field-dec-1/",
-      "source": "CBSSPORTS",
-      "category": "nba",
-      "timestamp": 1796136880
-    },
-    {
-      "title": "Harry Potter Season 1 HBO TV Show Episode Schedule Confirmed, New Images Released",
-      "link": "https://www.ign.com/articles/harry-potter-season-1-hbo-tv-show-episode-schedule-released",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1796136135
-    },
-    {
-      "title": "Pure raises $13 million to build a modern market for precious metals",
-      "link": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796134919
-    },
-    {
-      "title": "Khosla Ventures files to raise more than $6B across three new funds",
-      "link": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796134850
     },
     {
       "title": "Earth just spent a full week above 2° C of warming for the first time",
@@ -79,53 +492,11 @@
       "timestamp": 1796134512
     },
     {
-      "title": "GTA 6 Players Are Already Pulling Off Ridiculously Stylish Heists That Even Rockstar Probably Never Saw Coming",
-      "link": "https://www.ign.com/articles/gta-6-players-share-best-heists-getaways",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1796133705
-    },
-    {
-      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-      "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796133600
-    },
-    {
-      "title": "YouTube launches year-end recaps for videos and music",
-      "link": "https://techcrunch.com/2026/12/01/youtube-launches-year-end-recaps-for-videos-and-music/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796133600
-    },
-    {
-      "title": "Yuka becomes a Yelp for consumer goods with its new reviews feature",
-      "link": "https://techcrunch.com/2026/12/01/yuka-becomes-a-yelp-for-consumer-goods-with-its-new-reviews-feature/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796133600
-    },
-    {
-      "title": "Hasbro Reveals New Minecraft Editions of Monopoly, Now Available Exclusively at Target",
-      "link": "https://www.ign.com/articles/hasbro-monopoly-minecraft-edition-board-game-announcement",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1796133600
-    },
-    {
       "title": "Panthers deliver knockout blow to NFC South rival Buccaneers; grading first-year college football coaches",
       "link": "https://www.cbssports.com/nfl/news/panthers-deliver-knockout-blow-to-nfc-south-rival-buccaneers-grading-first-year-college-football-coaches/",
       "source": "CBSSPORTS",
       "category": "nba",
       "timestamp": 1796133379
-    },
-    {
-      "title": "Colossal Biosciences unveils two new dire wolf cubs as part of its de-extinction project",
-      "link": "https://techcrunch.com/2026/12/01/colossal-biosciences-unveils-two-new-dire-wolf-cubs-as-part-of-its-de-extinction-project/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796132859
     },
     {
       "title": "Luka Dončić reportedly asked NBA not to punish fan who shoved him after flinging wristband",
@@ -142,27 +513,6 @@
       "timestamp": 1796131591
     },
     {
-      "title": "Amazon is shutting down its Kindle e-book store in India",
-      "link": "https://techcrunch.com/2026/12/01/amazon-is-shutting-down-its-kindle-e-book-store-in-india/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796130283
-    },
-    {
-      "title": "Whoop’s fitness bands can now detect strength exercises automatically",
-      "link": "https://techcrunch.com/2026/12/01/whoops-fitness-bands-can-now-detect-strength-exercises-automatically/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796130000
-    },
-    {
-      "title": "Dr. Doom Is Getting Yet Another Adidas Shoe — Here's an Exclusive First Look at the Upcoming Sole Play Drop",
-      "link": "https://www.ign.com/articles/avengers-doomsday-x-sole-play-dr-doom-sneaker-collaboration-exclusive-first-look",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1796130000
-    },
-    {
       "title": "A vision of the future: SpaceX goes a full month without a Falcon 9 Starlink launch",
       "link": "https://www.space.com/space-exploration/launches-spacecraft/a-vision-of-the-future-spacex-goes-a-full-month-without-a-falcon-9-starlink-launch",
       "source": "SPACE",
@@ -177,74 +527,11 @@
       "timestamp": 1796129780
     },
     {
-      "title": "Swery Says He Might Have to Stop Playing GTA 6 Because of NPC Road Rage",
-      "link": "https://www.ign.com/articles/swery-says-he-might-have-to-stop-playing-gta-6-because-of-npc-road-rage",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1796129167
-    },
-    {
       "title": "A forgotten World War II invention inspires “super ice” that rivals concrete in strength",
       "link": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
       "source": "SCIENCEDAILY",
       "category": "science",
       "timestamp": 1796128935
-    },
-    {
-      "title": "Less Than 24 Hours After Rockstar Patched Out GTA 6's First-Person Glitch, Players Have Discovered a New One",
-      "link": "https://www.ign.com/articles/gta-6-new-first-person-glitch-post-patch",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1796127722
-    },
-    {
-      "title": "Dragon Age: The Veilguard Protagonist Rook Was Supposed To Lead a New Trilogy, and the First Game Would Have Actually Been About Solas",
-      "link": "https://www.ign.com/articles/dragon-age-the-veilguard-trilogy-rook",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1796126623
-    },
-    {
-      "title": "GTA 6 Xbox Player Grinds 150 Hours Since Launch to Claim World First Mythic Achievement for 100% Completion",
-      "link": "https://www.ign.com/articles/100-percent-completed-gta-6-on-xbox",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1796125894
-    },
-    {
-      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-      "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796113800
-    },
-    {
-      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-      "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796112000
-    },
-    {
-      "title": "Eight Sleep offers free replacements after update disables some of its older devices",
-      "link": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796108080
-    },
-    {
-      "title": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
-      "link": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796104800
-    },
-    {
-      "title": "Street Fighter Lands on Digital After Disappointing Box Office Run",
-      "link": "https://www.ign.com/articles/how-to-watch-street-fighter-reboot-streaming",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1796101260
     },
     {
       "title": "How Trail Blazers parlayed Damian Lillard, Jrue Holiday into becoming surprise contender in West",
@@ -261,48 +548,6 @@
       "timestamp": 1796088732
     },
     {
-      "title": "Pokémon Fan's Mom Makes Hand-Painted Van Gogh Pikachu Card, and It's Almost Identical to the Real Thing",
-      "link": "https://www.ign.com/articles/pokemon-fans-mom-makes-hand-painted-van-gogh-pikachu-card-and-its-almost-identical-to-the-real-thing",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1796087829
-    },
-    {
-      "title": "Rockstar Games Confirms GTA 6 Was Designed With Future Updates in Mind",
-      "link": "https://www.ign.com/articles/rockstar-games-confirms-gta-6-was-designed-with-future-updates-in-mind",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1796085435
-    },
-    {
-      "title": "The Legend of Zelda: Ocarina of Time Remake Players Are Experiencing the Sheik Reveal for the First Time, and Their Reactions Are Priceless",
-      "link": "https://www.ign.com/articles/the-legend-of-zelda-ocarina-of-time-remake-players-are-experiencing-the-sheik-reveal-for-the-first-time-and-their-reactions-are-priceless",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1796085320
-    },
-    {
-      "title": "GTA 6's Fashion Is So Good That Players Made a Dress Up Game Using Lucia's Clothing",
-      "link": "https://www.ign.com/articles/gta-6s-fashion-is-so-good-that-players-made-a-dress-up-game-using-lucias-clothing",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1796085088
-    },
-    {
-      "title": "LA Noire 2 Theories Heat Up After Fans Dig Into GTA 6 Credits",
-      "link": "https://www.ign.com/articles/la-noire-2-theories-heat-up-after-fans-dig-into-gta-6-credits",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1796084076
-    },
-    {
-      "title": "Blizzard Announces Holly Longdale to Lead New Development Team, Teasing World of Warcraft Expanding Universe",
-      "link": "https://www.ign.com/articles/blizzard-announces-holly-longdale-to-lead-new-development-team-teasing-world-of-warcraft-expanding-universe",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1796083677
-    },
-    {
       "title": "Princeton scientists build a computer with living brain cells that could transform AI",
       "link": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
       "source": "SCIENCEDAILY",
@@ -315,13 +560,6 @@
       "source": "ARSTECHNICA",
       "category": "hacker",
       "timestamp": 1796081366
-    },
-    {
-      "title": "Allstate’s tech outage enters second week as some systems come back online",
-      "link": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796081245
     },
     {
       "title": "Private Cygnus XL spacecraft delivers 11,000 pounds of cargo to the International Space Station",
@@ -338,13 +576,6 @@
       "timestamp": 1796077161
     },
     {
-      "title": "China’s new export rules may block US access to robotics hardware",
-      "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1796076450
-    },
-    {
       "title": "The Phantom Galaxy doubled its size in record time and, astronomers may finally know why",
       "link": "https://www.space.com/astronomy/galaxies/the-phantom-galaxy-doubled-its-size-in-record-time-and-astronomers-may-finally-know-why",
       "source": "SPACE",
@@ -357,13 +588,6 @@
       "source": "SPACE",
       "category": "space",
       "timestamp": 1796074200
-    },
-    {
-      "title": "Apple launches its first (RED) products in three years",
-      "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1796074032
     },
     {
       "title": "Today's top games to watch, best bets, odds: Panthers vs. Buccaneers on MNF, Pelicans vs. Kings and more",
@@ -380,13 +604,6 @@
       "timestamp": 1796070117
     },
     {
-      "title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1796069616
-    },
-    {
       "title": "Miami Heat to host 2028 NBA All-Star Weekend, first time since 1990",
       "link": "https://www.cbssports.com/nba/news/nba-all-star-weekend-2028-miami-heat/",
       "source": "CBSSPORTS",
@@ -401,34 +618,6 @@
       "timestamp": 1796068800
     },
     {
-      "title": "The best Black Friday deals Ars could find, updated for Cyber Monday",
-      "link": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1796067937
-    },
-    {
-      "title": "Trump FCC chair shrugs off ABC's court win, vows to keep punishing TV networks",
-      "link": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1796067485
-    },
-    {
-      "title": "SpaceX says it has 'no evidence' Iran used Starlink to attack US military bases",
-      "link": "https://www.space.com/space-exploration/satellites/spacex-says-it-has-no-evidence-iran-used-starlink-to-attack-us-military-bases",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1796067119
-    },
-    {
-      "title": "I thought I'd missed this Cyber Monday smart telescope deal, but I'm kicking off my astrophotography journey by saving three figures now!",
-      "link": "https://www.space.com/stargazing/skywatching-kit/i-thought-id-missed-this-cyber-monday-deal-but-im-kicking-off-my-astrophotography-journey-by-saving-three-figures-on-this-smart-telescope",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1796067000
-    },
-    {
       "title": "Knicks won't go to White House in December to celebrate title despite James Dolan's acceptance, per report",
       "link": "https://www.cbssports.com/nba/news/knicks-white-house-nba-championship-donald-trump-james-dolan/",
       "source": "CBSSPORTS",
@@ -436,116 +625,11 @@
       "timestamp": 1796065839
     },
     {
-      "title": "'Ace Combat 8' offers a grim warning about space warfare and surrendering our future to corporations",
-      "link": "https://www.space.com/entertainment/space-games/ace-combat-8-offers-a-grim-warning-about-space-warfare-and-surrendering-our-future-to-corporations",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1796065200
-    },
-    {
       "title": "What's wrong with the Celtics? Inside Boston's ugly skid and why things might be getting better soon",
       "link": "https://www.cbssports.com/nba/news/celtics-whats-wrong-tatum-white-pritchard/",
       "source": "CBSSPORTS",
       "category": "nba",
       "timestamp": 1796063562
-    },
-    {
-      "title": "Our best smart telescope for versatility is great for beginners, now at its lowest price since 2024 on Cyber Monday",
-      "link": "https://www.space.com/stargazing/skywatching-kit/our-best-smart-telescope-for-versatility-is-great-for-beginners-now-at-its-lowest-price-since-2024-on-cyber-monday",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1796063400
-    },
-    {
-      "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
-      "link": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1796063289
-    },
-    {
-      "title": "The Star Wars: Starfighter teaser is finally here",
-      "link": "https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1796062708
-    },
-    {
-      "title": "'Star Wars: Starfighter' gets its 1st teaser trailer, showing off Ryan Gosling in high-speed dogfights",
-      "link": "https://www.space.com/entertainment/space-movies-shows/star-wars-starfighter-gets-its-1st-teaser-trailer-showing-off-ryan-gosling-in-high-speed-dogfights",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1796062288
-    },
-    {
-      "title": "On this day in space! Nov. 30, 1954: A 10-pound meteorite crashed through Alabama woman's roof while she was napping on the couch (and hit her!)",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-november-30-2026",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1796061132
-    },
-    {
-      "title": "Google announces expansion of SMS verification to unlock suspended accounts",
-      "link": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1796060374
-    },
-    {
-      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-      "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1796059328
-    },
-    {
-      "title": "Astronomers discover an 'invincible' star that survived its own supernova explosion",
-      "link": "https://www.space.com/astronomy/stars/astronomers-discover-an-invincible-star-that-survived-its-own-supernova-explosion",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1796058000
-    },
-    {
-      "title": "Are you an astrophotographer looking to go pro? Save $500 with this Cyber Monday Sony mirrorless camera deal",
-      "link": "https://www.space.com/stargazing/skywatching-kit/astrophotographers-save-500-dollars-cyber-monday-sony-camera-deal",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1796057100
-    },
-    {
-      "title": "F1 in Qatar: You can tell this track was made for motorbikes",
-      "link": "https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1796056299
-    },
-    {
-      "title": "SpaceX launches classified Space Force mission on 2nd leg of spaceflight doubleheader (video)",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-space-force-mission-on-2nd-leg-of-spaceflight-doubleheader-video",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1796054495
-    },
-    {
-      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
-      "link": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1796049603
-    },
-    {
-      "title": "Ranking NBA's biggest winners and losers of the week: Blazers are undeniable, Thunder face long-term questions",
-      "link": "https://www.cbssports.com/nba/news/ranking-nba-biggest-winners-losers-of-the-week-blazers-hawks-wizards-thunder-nov-30/",
-      "source": "CBSSPORTS",
-      "category": "nba",
-      "timestamp": 1796048377
-    },
-    {
-      "title": "NBA hot seat rankings: Six coaches whose jobs could be in danger at quarter mark of season",
-      "link": "https://www.cbssports.com/nba/news/nba-hot-seat-rankings-quarter-mark-kings-cavaliers-pelicans-raptors-nets-hornets/",
-      "source": "CBSSPORTS",
-      "category": "nba",
-      "timestamp": 1796046921
     },
     {
       "title": "This bullet-stopping metal foam could make cars dramatically safer",
@@ -562,13 +646,6 @@
       "timestamp": 1796041506
     },
     {
-      "title": "After 15 months with GrapheneOS, I won't go back to stock Android",
-      "link": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1796040018
-    },
-    {
       "title": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
       "link": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
       "source": "SCIENCEDAILY",
@@ -583,13 +660,6 @@
       "timestamp": 1796000544
     },
     {
-      "title": "Wizards coaching candidates: Where Washington could turn next after firing Brian Keefe",
-      "link": "https://www.cbssports.com/nba/news/wizards-coaching-candidates-brian-keefe-fired/",
-      "source": "CBSSPORTS",
-      "category": "nba",
-      "timestamp": 1795978432
-    },
-    {
       "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
       "link": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
       "source": "SCIENCEDAILY",
@@ -602,76 +672,6 @@
       "source": "SCIENCEDAILY",
       "category": "science",
       "timestamp": 1795956928
-    },
-    {
-      "title": "Black hole collisions may obey a surprisingly simple law of nature",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1795950192
-    },
-    {
-      "title": "LSD and psilocybin leave surprisingly different marks on the brain",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1795943623
-    },
-    {
-      "title": "Wizards fire Brian Keefe: Washington moves on from coach amid stretch of 10 losses in 13 games",
-      "link": "https://www.cbssports.com/nba/news/wizards-fire-coach-brian-keefe-trae-young-anthony-davis-aj-dybantsa/",
-      "source": "CBSSPORTS",
-      "category": "nba",
-      "timestamp": 1795926066
-    },
-    {
-      "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1795925758
-    },
-    {
-      "title": "Blackbirds may recognize venomous snakes without ever encountering them",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1795922291
-    },
-    {
-      "title": "Why damaged nerves struggle to heal may come down to a single protein",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1795913899
-    },
-    {
-      "title": "NBA Cup bracket, group stage winners and losers: West filled with surprises; Knicks, Lakers flame out",
-      "link": "https://www.cbssports.com/nba/news/2026-nba-cup-bracket-schedule-group-stage-winners-and-losers/",
-      "source": "CBSSPORTS",
-      "category": "nba",
-      "timestamp": 1795875850
-    },
-    {
-      "title": "Stephen Curry injury update: Warriors close to getting their star back, and it can't come soon enough",
-      "link": "https://www.cbssports.com/nba/news/stephen-curry-injury-update-timeline-warriors/",
-      "source": "CBSSPORTS",
-      "category": "nba",
-      "timestamp": 1795874311
-    },
-    {
-      "title": "Fan shoves Luka Dončić after he flings his wristband at a woman in crowd",
-      "link": "https://www.cbssports.com/nba/news/fan-shoves-luka-doncic-after-he-flings-his-wristband-at-a-woman-in-crowd/",
-      "source": "CBSSPORTS",
-      "category": "nba",
-      "timestamp": 1795873122
-    },
-    {
-      "title": "Former lottery pick Rob Dillingham sucker-punched in G League game, leading to scrum, multiple ejections",
-      "link": "https://www.cbssports.com/nba/news/rob-dillingham-punched-ejected-g-league-game-felix-okpara/",
-      "source": "CBSSPORTS",
-      "category": "nba",
-      "timestamp": 1795818628
     }
   ]
 }
