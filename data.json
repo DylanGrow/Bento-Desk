@@ -1,6 +1,104 @@
 {
-  "last_updated": 1796550670,
+  "last_updated": 1796581804,
   "items": [
+    {
+      "title": "Why Jontay Porter took a 'blowtorch' to NBA career amid gambling addiction: 'I was risking everything'",
+      "link": "https://www.cbssports.com/nba/news/jontay-porter-gambling-60-minutes-addiction/",
+      "source": "CBSSPORTS",
+      "category": "nba",
+      "timestamp": 1796578726
+    },
+    {
+      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+      "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1796578152
+    },
+    {
+      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+      "link": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796576700
+    },
+    {
+      "title": "Power Rangers: Battle for the Grid Suddenly Delisting Across All Platforms",
+      "link": "https://www.ign.com/articles/power-rangers-battle-for-the-grid-suddenly-delisting-across-all-platforms",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796576622
+    },
+    {
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796574756
+    },
+    {
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "link": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796572800
+    },
+    {
+      "title": "'Star Trek VI: The Undiscovered Country' at 35: This Cold War allegory was a fitting send-off for the Enterprise crew",
+      "link": "https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1796569200
+    },
+    {
+      "title": "On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1796566042
+    },
+    {
+      "title": "NBA Cup winners and losers: Grizzlies keep surprising; Tatum breaks out; Wemby-Flagg duel doesn't disappoint",
+      "link": "https://www.cbssports.com/nba/news/nba-cup-quarterfinals-winner-and-losers-76ers-hawks/",
+      "source": "CBSSPORTS",
+      "category": "nba",
+      "timestamp": 1796564568
+    },
+    {
+      "title": "One in five cancers may share the same hidden weakness",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1796560314
+    },
+    {
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1796559342
+    },
+    {
+      "title": "Do black holes destroy information?",
+      "link": "https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1796554800
+    },
+    {
+      "title": "The same physics that holds matter together could be driving the universe apart",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1796542475
+    },
+    {
+      "title": "Two quantum clues could crack the mystery of high-temperature superconductivity",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130075038.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1796539196
+    },
     {
       "title": "Ed Boon Shuts Down Mortal Kombat Reboot Rumors",
       "link": "https://www.ign.com/articles/ed-boon-shuts-down-mortal-kombat-reboot-rumors",
@@ -9,7 +107,14 @@
       "timestamp": 1796537185
     },
     {
-      "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos)",
+      "title": "Just 20 minutes of exercise may match a key brain benefit of sleep",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129061059.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1796530775
+    },
+    {
+      "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (video, photos)",
       "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
       "source": "SPACE",
       "category": "space",
@@ -42,6 +147,13 @@
       "source": "IGN",
       "category": "gaming",
       "timestamp": 1796508580
+    },
+    {
+      "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1796506191
     },
     {
       "title": "US official: China tested a new kind of space weapon nobody else has",
@@ -394,13 +506,6 @@
       "timestamp": 1796410335
     },
     {
-      "title": "Denis Villeneuve Prays Dunesday Will Be a 'Celebration of Cinema' After Dune: Part 3's Release Date Was Crashed by Avengers: Doomsday",
-      "link": "https://www.ign.com/articles/denis-villeneuve-prays-dunesday-will-be-a-celebration-of-cinema-after-dune-part-3s-release-date-was-crashed-by-avengers-doomsday",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1796410293
-    },
-    {
       "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
       "link": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
       "source": "SCIENCEDAILY",
@@ -485,25 +590,11 @@
       "timestamp": 1796396341
     },
     {
-      "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
-      "link": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796394593
-    },
-    {
       "title": "NBA Cup odds, picks: Sixers vs. Hawks, Spurs vs. Mavericks quarterfinals parlay from expert",
       "link": "https://www.cbssports.com/betting/news/nba-cup-odds-picks-sixers-vs-hawks-spurs-vs-mavericks-quarterfinals-parlay-from-expert/",
       "source": "CBSSPORTS",
       "category": "nba",
       "timestamp": 1796393666
-    },
-    {
-      "title": "Data centers and startups face big changes with new permitting bill",
-      "link": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796393641
     },
     {
       "title": "Predicting the NBA Cup results: Expert picks for quarterfinals, semifinals and who wins it all",
@@ -534,20 +625,6 @@
       "timestamp": 1796391094
     },
     {
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796389200
-    },
-    {
-      "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
-      "link": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1796385610
-    },
-    {
       "title": "The Geminid meteor shower has begun! What to expect from one of the best shooting star displays of 2026",
       "link": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026",
       "source": "SPACE",
@@ -576,27 +653,6 @@
       "timestamp": 1796341020
     },
     {
-      "title": "The NSA's six steps to prepare for post-quantum cryptography",
-      "link": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1796337976
-    },
-    {
-      "title": "Tiny tardigrades could survive on Mars for 1,000 years, scientists say",
-      "link": "https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1796335200
-    },
-    {
-      "title": "On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-3-2026",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1796331241
-    },
-    {
       "title": "Kings coaching candidates: Tom Thibodeau among options for Sacramento after firing of Doug Christie",
       "link": "https://www.cbssports.com/nba/news/sacramento-kings-coaching-candidates-tom-thibodeau-doug-christie/",
       "source": "CBSSPORTS",
@@ -611,67 +667,11 @@
       "timestamp": 1796329832
     },
     {
-      "title": "Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1796328000
-    },
-    {
-      "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1796326641
-    },
-    {
       "title": "What's gotten into the Bucks? How Milwaukee knocked off three NBA title favorites after miserable 2-18 start",
       "link": "https://www.cbssports.com/nba/news/bucks-winning-streak-spurs-knicks-thunder-kelel-ware-tyler-herro/",
       "source": "CBSSPORTS",
       "category": "nba",
       "timestamp": 1796325824
-    },
-    {
-      "title": "Kings fire Doug Christie amid NBA-worst 2-19 start: Sacramento still searching for head coach stability",
-      "link": "https://www.cbssports.com/nba/news/kings-fire-doug-christie-stability-darius-acuff/",
-      "source": "CBSSPORTS",
-      "category": "nba",
-      "timestamp": 1796324727
-    },
-    {
-      "title": "How did the Kings get here? Inside the NBA's most dysfunctional franchise after firing of coach Doug Christie",
-      "link": "https://www.cbssports.com/nba/news/how-did-kings-get-here-inside-most-dysfunctional-franchise-in-nba/",
-      "source": "CBSSPORTS",
-      "category": "nba",
-      "timestamp": 1796323262
-    },
-    {
-      "title": "Massive study of 1.1 million people reveals how DNA helps shape your personality",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1796309919
-    },
-    {
-      "title": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1796292720
-    },
-    {
-      "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1796290448
-    },
-    {
-      "title": "Lab-grown human embryo models have a surprising problem",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1796285881
     }
   ]
 }
