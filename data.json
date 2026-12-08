@@ -1,6 +1,391 @@
 {
-  "last_updated": 1796723023,
+  "last_updated": 1796766178,
   "items": [
+    {
+      "title": "American satellites capture interior of China's mysterious Shenlong space plane (photos)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/american-satellites-capture-interior-of-chinas-mysterious-shenlong-space-plane-photos",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1796765822
+    },
+    {
+      "title": "Vevo is shutting down in 2027",
+      "link": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796765195
+    },
+    {
+      "title": "Making sense of Silicon Valley’s fears of broken web encryption",
+      "link": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796764800
+    },
+    {
+      "title": "Ripples in spacetime from black hole collisions fail to reveal the secrets of event horizons",
+      "link": "https://www.space.com/astronomy/black-holes/ripples-in-spacetime-from-black-hole-collisions-fail-to-reveal-the-secrets-of-event-horizons",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1796763600
+    },
+    {
+      "title": "Walmart heiress Nancy Walton Laurie expected to win Vegas NBA expansion bid; Kraken owner could get Seattle",
+      "link": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-walmart-laurie-seattle-kraken-holloway/",
+      "source": "CBSSPORTS",
+      "category": "nba",
+      "timestamp": 1796763416
+    },
+    {
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796761933
+    },
+    {
+      "title": "Today's top games to watch, best bets, odds: Spurs vs. Grizzlies, Omaha vs. Texas Tech and more",
+      "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-spurs-vs-grizzlies-omaha-vs-texas-tech-and-more/",
+      "source": "CBSSPORTS",
+      "category": "nba",
+      "timestamp": 1796761845
+    },
+    {
+      "title": "'Zoom in!' Scientists urge you to explore amazing 1st images from the Roman Space Telescope",
+      "link": "https://www.space.com/astronomy/zoom-in-scientists-urge-you-to-explore-amazing-1st-images-from-the-roman-space-telescope",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1796761800
+    },
+    {
+      "title": "US government loosens block on wind power approvals",
+      "link": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1796760883
+    },
+    {
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796760526
+    },
+    {
+      "title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
+      "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1796760278
+    },
+    {
+      "title": "Earth's 'temporary moon' QQ8 drifts away from our planet into deep space",
+      "link": "https://www.space.com/astronomy/earth/earths-temporary-moon-qq8-drifts-away-from-our-planet-into-deep-space",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1796760000
+    },
+    {
+      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+      "link": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1796759630
+    },
+    {
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796759107
+    },
+    {
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1796759087
+    },
+    {
+      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+      "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1796757749
+    },
+    {
+      "title": "Mars was habitable multiple times in its history. Could life still be there?",
+      "link": "https://www.space.com/astronomy/mars/mars-was-habitable-multiple-times-in-its-history-could-life-still-be-there",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1796756400
+    },
+    {
+      "title": "Anthony Davis landing spots: Ranking top fits for star big man as Raptors, Warriors, more emerge as suitors",
+      "link": "https://www.cbssports.com/nba/news/anthony-davis-landing-spots-trade-wizards-hawks-raptors-warriors-blazers/",
+      "source": "CBSSPORTS",
+      "category": "nba",
+      "timestamp": 1796755486
+    },
+    {
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796753042
+    },
+    {
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796752800
+    },
+    {
+      "title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
+      "link": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796752800
+    },
+    {
+      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+      "link": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1796752385
+    },
+    {
+      "title": "A tale of two production designs: Ramayana and Whalefall",
+      "link": "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1796751767
+    },
+    {
+      "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+      "link": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-19/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1796750607
+    },
+    {
+      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+      "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1796750040
+    },
+    {
+      "title": "NBA Hater Report: Let Selena Gomez and the 2008 housing crisis explain the state of the Knicks",
+      "link": "https://www.cbssports.com/nba/news/nba-hater-report-knicks-title-defense-expectations/",
+      "source": "CBSSPORTS",
+      "category": "nba",
+      "timestamp": 1796749437
+    },
+    {
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796749238
+    },
+    {
+      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+      "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796749200
+    },
+    {
+      "title": "SpaceX gets fired up for its next Starship launch with full duration upper stage engine test (video)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-gets-fired-up-for-its-next-starship-launch-with-full-duration-upper-stage-engine-test-video",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1796749200
+    },
+    {
+      "title": "Toba supervolcano has fuel for eruptions, but not as big as its past ones",
+      "link": "https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1796748755
+    },
+    {
+      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Celtics-Hawks, Spurs-Grizzlies, NBA Cup Tuesday",
+      "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-celtics-hawks-spurs-grizzlies-nba-cup-tuesday/",
+      "source": "CBSSPORTS",
+      "category": "nba",
+      "timestamp": 1796748360
+    },
+    {
+      "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+      "link": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796748060
+    },
+    {
+      "title": "2026 NBA betting promos: Get almost $4,000 in bonuses from top online betting apps, sportsbooks for December 8",
+      "link": "https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-in-bonuses-from-top-online-betting-apps-sportsbooks-for-december-8/",
+      "source": "CBSSPORTS",
+      "category": "nba",
+      "timestamp": 1796747070
+    },
+    {
+      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+      "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796745600
+    },
+    {
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796745600
+    },
+    {
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796744860
+    },
+    {
+      "title": "Roblox brings its AI game creation tool Build to the US",
+      "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796744468
+    },
+    {
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796742082
+    },
+    {
+      "title": "The EV market isn't getting a fair shake in America",
+      "link": "https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1796742012
+    },
+    {
+      "title": "NASA's Roman Space Telescope takes a stunning look at 'cosmic bubble gum' | Space photo of the day for Dec. 8, 2026",
+      "link": "https://www.space.com/astronomy/nasas-roman-space-telescope-takes-a-stunning-look-at-cosmic-bubble-gum-space-photo-of-the-day-for-dec-8-2026",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1796742000
+    },
+    {
+      "title": "NBA Cup parlay picks for Tuesday semifinals: Hawks, Grizzlies getting little respect as solid home underdogs",
+      "link": "https://www.cbssports.com/betting/news/nba-cup-parlay-picks-for-tuesday-semifinals-hawks-grizzlies-getting-little-respect-as-solid-home-underdogs/",
+      "source": "CBSSPORTS",
+      "category": "nba",
+      "timestamp": 1796740627
+    },
+    {
+      "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+      "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1796740239
+    },
+    {
+      "title": "Unistellar Envision review: Smart binoculars at a stupid price",
+      "link": "https://arstechnica.com/gadgets/2026/12/unistellar-envision-review-smart-binoculars-at-a-stupid-price/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1796739175
+    },
+    {
+      "title": "After efficiency and performance, Lucid’s new platform focuses on cost",
+      "link": "https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1796738417
+    },
+    {
+      "title": "Future NASA missions face safety and success risks after Goddard cuts, report says",
+      "link": "https://www.space.com/space-exploration/future-nasa-missions-face-safety-and-success-risks-after-goddard-cuts-report-says",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1796738400
+    },
+    {
+      "title": "Seahawks improve NFL playoffs outlook with rout of Cowboys; Michigan must pivot after DeBoer rejection",
+      "link": "https://www.cbssports.com/nfl/news/seahawks-improve-nfl-playoffs-outlook-with-rout-of-cowboys-michigan-must-pivot-after-deboer-rejection/",
+      "source": "CBSSPORTS",
+      "category": "nba",
+      "timestamp": 1796738180
+    },
+    {
+      "title": "Saturn’s icy moon may be making alien life easier to find",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1796737343
+    },
+    {
+      "title": "Your brain has a hidden filter that helps decide which memories to keep",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1796736308
+    },
+    {
+      "title": "James Webb Space Telescope reveals how the universe's most hellish worlds are made",
+      "link": "https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-reveals-how-the-universes-most-hellish-worlds-are-made",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1796734800
+    },
+    {
+      "title": "Tiny grains of sand could reveal what Mars was like billions of years ago",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080918.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1796734140
+    },
+    {
+      "title": "The Sun contains 55% more silver than we thought, solving a cosmic mystery",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080905.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1796732390
+    },
+    {
+      "title": "Scientists discover the body’s hidden “off switch” for inflammation",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202040707.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1796728617
+    },
+    {
+      "title": "'We have a working telescope': NASA chief says the 1st Roman Space Telescope images are amazing — and a big relief",
+      "link": "https://www.space.com/astronomy/we-have-a-working-telescope-nasa-chief-says-the-1st-roman-space-telescope-images-are-amazing-and-a-big-relief",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1796727600
+    },
+    {
+      "title": "Popular sweeteners may have hidden effects that last for generations",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261203013104.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1796704634
+    },
+    {
+      "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1796700021
+    },
     {
       "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
       "link": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
@@ -9,18 +394,25 @@
       "timestamp": 1796696721
     },
     {
+      "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1796690534
+    },
+    {
+      "title": "Four tiny molecular changes reveal a new way to rewire living cells",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1796689516
+    },
+    {
       "title": "How to watch 'Klara and the Sun' online — stream the Kazuo Ishiguro adaptation from anywhere",
       "link": "https://www.space.com/entertainment/space-movies-shows/watch-klara-and-the-sun-online-stream-the-kazuo-ishiguro-adaptation-from-anywhere",
       "source": "SPACE",
       "category": "space",
       "timestamp": 1796688000
-    },
-    {
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796685694
     },
     {
       "title": "Recovered files expose years of bar exam tampering in Arkansas",
@@ -37,39 +429,11 @@
       "timestamp": 1796681370
     },
     {
-      "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
-      "link": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1796681274
-    },
-    {
       "title": "NBA, EuroLeague negotiations are reportedly on a 'knife's edge': Here's what it means for NBA Europe",
       "link": "https://www.cbssports.com/nba/news/nba-euroleague-negotiations-what-that-means-for-nba-europe/",
       "source": "CBSSPORTS",
       "category": "nba",
       "timestamp": 1796680358
-    },
-    {
-      "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
-      "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796680338
-    },
-    {
-      "title": "California orders wireless carriers to publish accurate signal strength maps",
-      "link": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1796679672
-    },
-    {
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796678615
     },
     {
       "title": "NASA unveils stunning 1st images from Nancy Grace Roman Space Telescope to reveal 'just how extraordinarily beautiful the universe really is'",
@@ -86,60 +450,11 @@
       "timestamp": 1796675449
     },
     {
-      "title": "Suno wants to redefine what counts as AI-generated music with new label",
-      "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796673600
-    },
-    {
-      "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
-      "link": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796673382
-    },
-    {
       "title": "1st trailer for 'The Simpsons vs. The Future' drops, spoofing 'Avengers: Doomsday' with Homer as Captain America and Bart as Thor (video)",
       "link": "https://www.space.com/entertainment/space-movies-shows/1st-trailer-for-the-simpsons-vs-the-future-drops-spoofing-avengers-doomsday-with-homer-as-captain-america-and-bart-as-thor-video",
       "source": "SPACE",
       "category": "space",
       "timestamp": 1796673348
-    },
-    {
-      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
-      "link": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1796670163
-    },
-    {
-      "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
-      "link": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796668749
-    },
-    {
-      "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
-      "link": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796668677
-    },
-    {
-      "title": "2026 NBA betting promos: Get almost $4,000 in bonuses from top online betting apps, sportsbooks, Monday Dec. 7",
-      "link": "https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-in-bonuses-from-top-online-betting-apps-sportsbooks-monday-dec-7/",
-      "source": "CBSSPORTS",
-      "category": "nba",
-      "timestamp": 1796667119
-    },
-    {
-      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
-      "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1796665974
     },
     {
       "title": "Watch China's Tianwen-2 asteroid probe collect rare samples from Earth's 'mini-moon' Kamo'oalewa (video)",
@@ -149,46 +464,11 @@
       "timestamp": 1796663971
     },
     {
-      "title": "F1 in Abu Dhabi: Now no one has to drive these cars again",
-      "link": "https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1796663863
-    },
-    {
-      "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
-      "link": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796662803
-    },
-    {
-      "title": "Reddit tightens teens’ access to chat, mature content, and more",
-      "link": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796662800
-    },
-    {
-      "title": "Kindle books are getting their own version of a director’s commentary with ‘Author Notes’",
-      "link": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796662011
-    },
-    {
       "title": "SpaceX launches 32 internet satellites to orbit — but they aren't Starlinks (video)",
       "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-eutelsat-oneweb-internet-satellites-vandenberg",
       "source": "SPACE",
       "category": "space",
       "timestamp": 1796659808
-    },
-    {
-      "title": "Ars Live: How to make sure AI benefits society",
-      "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1796659239
     },
     {
       "title": "NBA Rumors: Raptors, Blazers showing interest in Anthony Davis; Possible Kevin Love reunion with LeBron James",
@@ -198,109 +478,11 @@
       "timestamp": 1796658990
     },
     {
-      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796658453
-    },
-    {
-      "title": "2027 Lucid Gravity GT-S first drive: another 1,000 hp electric SUV",
-      "link": "https://arstechnica.com/cars/2026/12/2027-lucid-gravity-gt-s-first-drive-another-1000-hp-electric-suv/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1796656545
-    },
-    {
-      "title": "Russian cargo spacecraft spotted over Africa on its way to the ISS | Space photo of the day for Dec. 7, 2026",
-      "link": "https://www.space.com/space-exploration/international-space-station/russian-cargo-spacecraft-spotted-over-africa-on-its-way-to-the-iss-space-photo-of-the-day-for-dec-7-2026",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1796655600
-    },
-    {
-      "title": "A love letter to arcades: How I helped make Arcade Dreams",
-      "link": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1796654251
-    },
-    {
-      "title": "The New York Times is acquiring Letterboxd for $330M",
-      "link": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796654125
-    },
-    {
-      "title": "DoorDash data breach leaks over 273M users’ addresses",
-      "link": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796654033
-    },
-    {
-      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
-      "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1796653664
-    },
-    {
-      "title": "LG’s battery business resumes partial production after cyberattack",
-      "link": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796653124
-    },
-    {
-      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-      "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796652555
-    },
-    {
-      "title": "Cohere updates its open source transcription model, launches a nano version",
-      "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796652000
-    },
-    {
       "title": "Ranking NBA's biggest winners and losers of the week: Grizzlies shine on the big stage, Knicks look hungover",
       "link": "https://www.cbssports.com/nba/news/ranking-nba-biggest-winners-losers-of-the-week-knicks-nuggets-grizzlies-rockets-dec-7/",
       "source": "CBSSPORTS",
       "category": "nba",
       "timestamp": 1796651232
-    },
-    {
-      "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
-      "link": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1796649640
-    },
-    {
-      "title": "Pollution and collision risks: Opponents look to overturn approval of 1 million SpaceX data-center satellites",
-      "link": "https://www.space.com/space-exploration/satellites/pollution-and-collision-risks-opponents-look-to-overturn-approval-of-1-million-spacex-data-center-satellites",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1796648400
-    },
-    {
-      "title": "It's been a long wait, but here's the Beyond the Spider-Verse trailer",
-      "link": "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1796645929
-    },
-    {
-      "title": "NASA reveals 1st images from the Roman Space Telescope today: Watch it live",
-      "link": "https://www.space.com/astronomy/nasa-will-release-the-1st-images-from-the-roman-space-telescope-today-watch-it-live",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1796641200
     },
     {
       "title": "Stretching diamonds unlocks a hidden quantum power",
@@ -352,32 +534,11 @@
       "timestamp": 1796578726
     },
     {
-      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
-      "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1796578152
-    },
-    {
       "title": "Popular sleep supplement linked to a 90% higher risk of heart failure",
       "link": "https://www.sciencedaily.com/releases/2026/12/261203012508.htm",
       "source": "SCIENCEDAILY",
       "category": "science",
       "timestamp": 1796578037
-    },
-    {
-      "title": "'Star Trek VI: The Undiscovered Country' at 35: This Cold War allegory was a fitting send-off for the Enterprise crew",
-      "link": "https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1796569200
-    },
-    {
-      "title": "On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1796566042
     },
     {
       "title": "NBA Cup winners and losers: Grizzlies keep surprising; Tatum breaks out; Wemby-Flagg duel doesn't disappoint",
@@ -387,55 +548,6 @@
       "timestamp": 1796564568
     },
     {
-      "title": "One in five cancers may share the same hidden weakness",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1796560314
-    },
-    {
-      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
-      "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1796559342
-    },
-    {
-      "title": "Do black holes destroy information?",
-      "link": "https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1796554800
-    },
-    {
-      "title": "The same physics that holds matter together could be driving the universe apart",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1796542475
-    },
-    {
-      "title": "Two quantum clues could crack the mystery of high-temperature superconductivity",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261130075038.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1796539196
-    },
-    {
-      "title": "Just 20 minutes of exercise may match a key brain benefit of sleep",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261129061059.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1796530775
-    },
-    {
-      "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (video, photos)",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1796524677
-    },
-    {
       "title": "Stephen Curry expected to return Monday: Warriors' struggles during his absence show how much they need him",
       "link": "https://www.cbssports.com/nba/news/stephen-curry-injury-return-golden-state-warriors/",
       "source": "CBSSPORTS",
@@ -443,123 +555,11 @@
       "timestamp": 1796518746
     },
     {
-      "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1796506191
-    },
-    {
-      "title": "US official: China tested a new kind of space weapon nobody else has",
-      "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1796502272
-    },
-    {
-      "title": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1796493011
-    },
-    {
-      "title": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1796489391
-    },
-    {
-      "title": "On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1796485833
-    },
-    {
-      "title": "Where do fast radio bursts come from?",
-      "link": "https://www.space.com/astronomy/where-do-fast-radio-bursts-come-from",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1796482800
-    },
-    {
-      "title": "Hazy exoplanet atmospheres might fuel the chemistry of life, scientists say",
-      "link": "https://www.space.com/astronomy/exoplanets/hazy-exoplanet-atmospheres-might-fuel-the-chemistry-of-life-scientists-say",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1796468400
-    },
-    {
-      "title": "Archaeologists discover 40,000-year-old masterpieces named “find of the year”",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1796448090
-    },
-    {
-      "title": "An extinct human species survived where scientists thought it couldn’t",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1796426626
-    },
-    {
       "title": "76ers vs. Hawks odds, picks, NBA Cup predictions, time: Use Polymarket promo code CBSSPORTS for $25 bonus",
       "link": "https://www.cbssports.com/prediction/news/76ers-vs-hawks-odds-picks-nba-cup-predictions-time-use-polymarket-promo-code-cbssports-for-25-bonus/",
       "source": "CBSSPORTS",
       "category": "nba",
       "timestamp": 1796424736
-    },
-    {
-      "title": "76ers' Joel Embiid admits he 'didn't want to be around basketball' as he endured injuries in recent seasons",
-      "link": "https://www.cbssports.com/nba/news/76ers-joel-embiid-knee-injuries-lebron-james-tyrese-maxey/",
-      "source": "CBSSPORTS",
-      "category": "nba",
-      "timestamp": 1796419651
-    },
-    {
-      "title": "Today's top games to watch, best bets, odds: No. 2 Utah vs. No. 9 Texas Tech, NBA Cup quarterfinals and more",
-      "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-no-2-utah-vs-no-9-texas-tech-nba-cup-quarterfinals-and-more/",
-      "source": "CBSSPORTS",
-      "category": "nba",
-      "timestamp": 1796416236
-    },
-    {
-      "title": "NBA quarter-mark grades for every West team: Spurs, Lakers cruising along; Thunder decimated by injuries",
-      "link": "https://www.cbssports.com/nba/news/nba-quarter-mark-grades-western-conference/",
-      "source": "CBSSPORTS",
-      "category": "nba",
-      "timestamp": 1796402592
-    },
-    {
-      "title": "2026 NBA betting promos: Get almost $4,000 in bonuses from top online betting apps, sportsbooks on Friday 12/4",
-      "link": "https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-bonuses-top-online-betting-apps-sportsbooks-friday-124/",
-      "source": "CBSSPORTS",
-      "category": "nba",
-      "timestamp": 1796399587
-    },
-    {
-      "title": "Klay Thompson passes Ray Allen on NBA 3-point list, strengthening case as second greatest shooter in history",
-      "link": "https://www.cbssports.com/nba/news/klay-thompson-nba-3-point-list-second-greatest-shooter-ray-allen/",
-      "source": "CBSSPORTS",
-      "category": "nba",
-      "timestamp": 1796396367
-    },
-    {
-      "title": "NBA Cup odds, picks: Sixers vs. Hawks, Spurs vs. Mavericks quarterfinals parlay from expert",
-      "link": "https://www.cbssports.com/betting/news/nba-cup-odds-picks-sixers-vs-hawks-spurs-vs-mavericks-quarterfinals-parlay-from-expert/",
-      "source": "CBSSPORTS",
-      "category": "nba",
-      "timestamp": 1796393666
-    },
-    {
-      "title": "Predicting the NBA Cup results: Expert picks for quarterfinals, semifinals and who wins it all",
-      "link": "https://www.cbssports.com/nba/news/2026-nba-cup-expert-predictions/",
-      "source": "CBSSPORTS",
-      "category": "nba",
-      "timestamp": 1796393614
     }
   ]
 }
