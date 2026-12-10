@@ -1,8 +1,99 @@
 {
-  "last_updated": 1796853593,
+  "last_updated": 1796897845,
   "items": [
     {
-      "title": "Pediatricians say more babies should get extra measles shot as outbreaks rage",
+      "title": "Microsoft Leaks Star Wars: Knights of the Old Republic Remake Trailer and Screenshots Ahead of The Game Awards 2026",
+      "link": "https://www.ign.com/articles/microsoft-leaks-star-wars-knights-of-the-old-republic-remake-trailer-and-screenshots-ahead-of-the-game-awards-2026",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796895229
+    },
+    {
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796868000
+    },
+    {
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796863094
+    },
+    {
+      "title": "Anthony Mackie and Simu Liu Reveal One of Their Marvel Castmates Wore a 'Fake Butt' in Avengers: Doomsday",
+      "link": "https://www.ign.com/articles/anthony-mackie-and-simu-liu-reveal-one-of-their-marvel-castmates-wore-a-fake-butt-in-avengers-doomsday",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796862887
+    },
+    {
+      "title": "The Elder Scrolls 3: Morrowind Joins Several Other Original Xbox Games in Getting Achievements",
+      "link": "https://www.ign.com/articles/the-elder-scrolls-3-morrowind-joins-several-other-original-xbox-games-in-getting-achievements",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796858706
+    },
+    {
+      "title": "Travis Scott Spotted Filming Music Video With GTA 6 Lucia Actress Manni L. Perez in Miami",
+      "link": "https://www.ign.com/articles/travis-scott-spotted-filming-music-video-with-gta-6-lucia-actress-manni-l-perez-in-miami",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796858378
+    },
+    {
+      "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
+      "link": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1796857443
+    },
+    {
+      "title": "'Somehow, Dark Helmet has returned!' as 'Spaceballs: The New One' drops 1st tantalizing trailer and poster (video)",
+      "link": "https://www.space.com/entertainment/space-movies-shows/somehow-dark-helmet-has-returned-as-spaceballs-the-new-one-drops-1st-tantalizing-trailer-and-poster-video",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1796855850
+    },
+    {
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796855199
+    },
+    {
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1796854772
+    },
+    {
+      "title": "Microsoft finally addresses years of complaints about Windows Search",
+      "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1796854703
+    },
+    {
+      "title": "Butcher & Blackbird Movie Casts Gotham's David Mazouz as the Phantom Flayer",
+      "link": "https://www.ign.com/articles/butcher-blackbird-movie-casts-gothams-david-mazouz-as-the-phantom-flayer",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796853893
+    },
+    {
+      "title": "Every Easter Egg We Found in the Sonic 4 Movie Trailer",
+      "link": "https://www.ign.com/articles/every-easter-egg-we-found-in-the-sonic-4-movie-trailer",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796853679
+    },
+    {
+      "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
       "link": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
       "source": "ARSTECHNICA",
       "category": "hacker",
@@ -14,6 +105,13 @@
       "source": "TECHCRUNCH",
       "category": "tech",
       "timestamp": 1796852936
+    },
+    {
+      "title": "Brandon Sanderson Explains the Best Way to Get Into the Wheel of Time Series",
+      "link": "https://www.ign.com/articles/brandon-sanderson-explains-the-best-way-to-get-into-the-wheel-of-time-book-series",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796852681
     },
     {
       "title": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
@@ -65,11 +163,25 @@
       "timestamp": 1796849593
     },
     {
+      "title": "Avengers: Doomsday Debuts New Battle Footage in a Real Housewives Crossover",
+      "link": "https://www.ign.com/articles/avengers-doomsday-debuts-new-battle-footage-in-a-real-housewives-crossover",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796849435
+    },
+    {
       "title": "Google will spin up quantum computer at MIT in 2028",
       "link": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
       "source": "ARSTECHNICA",
       "category": "hacker",
       "timestamp": 1796848572
+    },
+    {
+      "title": "GTA 6 Online Reportedly Won't Be Released Until Summer 2027 at the Earliest",
+      "link": "https://www.ign.com/articles/gta-6-online-release-date-summer-2027-rumor",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796848192
     },
     {
       "title": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
@@ -114,6 +226,20 @@
       "timestamp": 1796845820
     },
     {
+      "title": "Path of Exile 2 Gets Massive Class Nerfs Ahead of Launch and the Community Is Celebrating",
+      "link": "https://www.ign.com/articles/path-of-exile-2-gets-massive-class-nerfs-ahead-of-launch-and-the-community-is-celebrating",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796844912
+    },
+    {
+      "title": "Twin Peaks Game Officially Announced With First Look at Gameplay and How It Connects to the Original Series",
+      "link": "https://www.ign.com/articles/twin-peaks-game-announcement",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796844574
+    },
+    {
       "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
       "link": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
       "source": "ARSTECHNICA",
@@ -133,6 +259,20 @@
       "source": "TECHCRUNCH",
       "category": "tech",
       "timestamp": 1796843483
+    },
+    {
+      "title": "Call of Juarez: Gunslinger Is Free to Keep on Steam",
+      "link": "https://www.ign.com/articles/call-of-juarez-gunslinger-free-steam-december-2026",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796843109
+    },
+    {
+      "title": "Somehow, Dark Helmet Has Returned in the First Trailer for Spaceballs: The New One",
+      "link": "https://www.ign.com/articles/somehow-dark-helmet-has-returned-in-the-first-trailer-for-spaceballs-the-new-one",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796843080
     },
     {
       "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
@@ -170,11 +310,25 @@
       "timestamp": 1796841466
     },
     {
+      "title": "Story of Seasons Celebrates 30 Years With New Art, Special Giveaway",
+      "link": "https://www.ign.com/articles/story-of-seasons-celebrates-30-years-with-new-art-special-giveaway",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796839200
+    },
+    {
       "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
       "link": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
       "source": "ARSTECHNICA",
       "category": "hacker",
       "timestamp": 1796839039
+    },
+    {
+      "title": "Ben Affleck and Matt Damon Are Producing a Dunkin' Series for Food Network",
+      "link": "https://www.ign.com/articles/ben-affleck-and-matt-damon-are-producing-a-dunkin-series-for-food-network",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796839000
     },
     {
       "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
@@ -191,6 +345,13 @@
       "timestamp": 1796838467
     },
     {
+      "title": "Astro Bot Joins PS Plus Catalog Along With Mass Effect: Legendary Edition and More in December",
+      "link": "https://www.ign.com/articles/astro-bot-ps-plus-catalog-mass-effect-legendary-edition-dynasty-warriors-origins",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1796838169
+    },
+    {
       "title": "Why Jalen Brunson isn't as mad at Victor Wembanyama over that Finals Game 3 as Knicks fans are",
       "link": "https://www.cbssports.com/nba/news/jalen-brunson-victor-wembanyama-knicks-spurs-finals-game-3/",
       "source": "CBSSPORTS",
@@ -205,7 +366,7 @@
       "timestamp": 1796835600
     },
     {
-      "title": "Watch live: BepiColombo's 2 orbiters to separate at Mercury today",
+      "title": "2 orbiters of European-Japanese BepiColombo mission separate at Mercury",
       "link": "https://www.space.com/space-exploration/missions/watch-live-bepicolombos-2-orbiters-to-separate-at-mercury-today",
       "source": "SPACE",
       "category": "space",
@@ -217,27 +378,6 @@
       "source": "TECHCRUNCH",
       "category": "tech",
       "timestamp": 1796834668
-    },
-    {
-      "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
-      "link": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796834025
-    },
-    {
-      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-      "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796833800
-    },
-    {
-      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-      "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796829926
     },
     {
       "title": "The James Webb Space Telescope may have just discovered the 1st-known moons outside of our solar system",
@@ -273,13 +413,6 @@
       "source": "CBSSPORTS",
       "category": "nba",
       "timestamp": 1796828186
-    },
-    {
-      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-      "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1796826600
     },
     {
       "title": "Celtics, Spurs advance to NBA Cup final; Michigan finds new focus for coaching search",
@@ -436,32 +569,11 @@
       "timestamp": 1796761800
     },
     {
-      "title": "US government loosens block on wind power approvals",
-      "link": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1796760883
-    },
-    {
-      "title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
-      "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1796760278
-    },
-    {
       "title": "Earth's 'temporary moon' QQ8 drifts away from our planet into deep space",
       "link": "https://www.space.com/astronomy/earth/earths-temporary-moon-qq8-drifts-away-from-our-planet-into-deep-space",
       "source": "SPACE",
       "category": "space",
       "timestamp": 1796760000
-    },
-    {
-      "title": "Mars was habitable multiple times in its history. Could life still be there?",
-      "link": "https://www.space.com/astronomy/mars/mars-was-habitable-multiple-times-in-its-history-could-life-still-be-there",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1796756400
     },
     {
       "title": "Anthony Davis landing spots: Ranking top fits for star big man as Raptors, Warriors, more emerge as suitors",
