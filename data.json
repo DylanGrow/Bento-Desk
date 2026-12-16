@@ -1,6 +1,139 @@
 {
-  "last_updated": 1797389213,
+  "last_updated": 1797429408,
   "items": [
+    {
+      "title": "Exodus Dev Says Demo Feedback Will 'Inform Our Work' in the Final Months Before Launch",
+      "link": "https://www.ign.com/articles/exodus-dev-says-demo-feedback-will-inform-our-work-in-the-final-months-before-launch",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797427802
+    },
+    {
+      "title": "Pragmata Sells Over 3 Million Copies, Outselling Capcom's Own Onimusha: Way of the Sword",
+      "link": "https://www.ign.com/articles/pragmata-sells-over-3-million-copies",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797426888
+    },
+    {
+      "title": "Building blocks of life found in asteroid samples NASA returned to Earth: 'This may be the biggest discovery of the mission'",
+      "link": "https://www.space.com/astronomy/asteroids/building-blocks-of-life-found-in-asteroid-samples-nasa-returned-to-earth-this-may-be-the-biggest-discovery-of-the-mission",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1797426000
+    },
+    {
+      "title": "Taco Bell and Grub Hub Are Giving Away ‘Heated’ Delivery Mats So Your Nacho Fries Don’t Get Soggy",
+      "link": "https://www.ign.com/articles/taco-bell-and-grub-hub-are-giving-away-heated-delivery-mats-so-your-nacho-fries-dont-get-soggy",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797426000
+    },
+    {
+      "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1797424712
+    },
+    {
+      "title": "BioWare Co-Founder Says the Canadian Government's Interest in Saving the Studio Has Died Down",
+      "link": "https://www.ign.com/articles/bioware-canadian-government-interest-died-down",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797423759
+    },
+    {
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1797423353
+    },
+    {
+      "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1797423343
+    },
+    {
+      "title": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214013827.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1797422600
+    },
+    {
+      "title": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1797421265
+    },
+    {
+      "title": "Rockstar Releases GTA 6's NSFW Real Dimez Song With a Fun Easter Egg That Makes One Version of the Lyrics Official Canon",
+      "link": "https://www.ign.com/articles/gta-6-real-dimez-song-released-easter-egg-jason-credits",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797420576
+    },
+    {
+      "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1797419560
+    },
+    {
+      "title": "NASA's Roman Space Telescope could solve a mystery that the JWST couldn't: the universe's mysterious Little Red Dots",
+      "link": "https://www.space.com/astronomy/james-webb-space-telescope/nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst-couldnt-the-universes-mysterious-little-red-dots",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1797418800
+    },
+    {
+      "title": "Robert Downey Jr. Re-Recorded All His Avengers: Doomsday Dialogue Halfway Through Shooting the Movie After a Chance Encounter With a Latvian Hotel Worker",
+      "link": "https://www.ign.com/articles/robert-downey-jr-re-recorded-all-his-avengers-doomsday-dialogue-halfway-through-shooting-the-movie-after-a-chance-encounter-with-a-latvian-hotel-worker",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797418620
+    },
+    {
+      "title": "Spider-Man: Brand New Day Extended Version Swings Onto Netflix in the US Just in Time for New Year",
+      "link": "https://www.ign.com/articles/spider-man-brand-new-day-extended-version-swings-onto-netflix-in-the-us-just-in-time-for-new-year",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797412912
+    },
+    {
+      "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+      "link": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1797403518
+    },
+    {
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1797392520
+    },
+    {
+      "title": "Scientists discover the brain’s secret weapon against cancer",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1797390928
+    },
+    {
+      "title": "Nuggets vs. Trail Blazers picks, odds, prediction: Use the Polymarket promo code CBSSPORTS and get a $25 bonus",
+      "link": "https://www.cbssports.com/prediction/news/nuggets-vs-trail-blazers-picks-odds-prediction-use-the-polymarket-promo-code-cbssports-and-get-a-25-bonus-dec-15/",
+      "source": "CBSSPORTS",
+      "category": "nba",
+      "timestamp": 1797388818
+    },
     {
       "title": "Avengers: Doomsday Post-Credits Scene Limited to Infinity Vision Screenings Only",
       "link": "https://www.ign.com/articles/avengers-doomsday-post-credits-scene-limited-to-infinity-vision-screenings-only",
@@ -21,6 +154,13 @@
       "source": "TECHCRUNCH",
       "category": "tech",
       "timestamp": 1797380920
+    },
+    {
+      "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1797380364
     },
     {
       "title": "New York Game Awards 2027 Nominees Revealed Alongside Three New Categories",
@@ -156,13 +296,6 @@
       "timestamp": 1797364800
     },
     {
-      "title": "New Alien Movie Reportedly in the Works from Evil Dead Burn Director",
-      "link": "https://www.ign.com/articles/new-alien-movie-reportedly-in-the-works-from-evil-dead-burn-director",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797364468
-    },
-    {
       "title": "AI agents are running into a busywork problem",
       "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
       "source": "TECHCRUNCH",
@@ -177,13 +310,6 @@
       "timestamp": 1797363878
     },
     {
-      "title": "Avenged Sevenfold Frontman Responds After Slayer's Kerry King Reveals He Vetoed Bands He Didn't Like for GTA 6 Radio Station",
-      "link": "https://www.ign.com/articles/avenged-sevenfold-frontman-responds-after-slayers-kerry-king-reveals-he-vetoed-bands-he-didnt-like-for-gta-6-radio-station",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797363721
-    },
-    {
       "title": "On this day in space! Dec. 15, 1612: An astronomer observes the Andromeda Galaxy with a telescope for the 1st time",
       "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-15-2026",
       "source": "SPACE",
@@ -196,13 +322,6 @@
       "source": "CBSSPORTS",
       "category": "nba",
       "timestamp": 1797363021
-    },
-    {
-      "title": "Path of Exile 2 Players Are Realizing They'll Have to Play a Long Campaign Over and Over",
-      "link": "https://www.ign.com/articles/path-of-exile-2-players-are-realizing-theyll-have-to-play-a-long-campaign-over-and-over",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797361846
     },
     {
       "title": "'Avengers: Doomsday': What is Battleworld?",
@@ -247,20 +366,6 @@
       "timestamp": 1797360244
     },
     {
-      "title": "The Making of Halo Gets 'Satirical Comedy' Movie Starring God of War's Ólafur Darri Ólafsson",
-      "link": "https://www.ign.com/articles/the-making-of-halo-gets-satirical-comedy-movie-starring-god-of-wars-lafur-darri-lafsson",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797360175
-    },
-    {
-      "title": "HBO's Harry Potter Reportedly Cost a Whopping $200 Million for Its First Season Alone",
-      "link": "https://www.ign.com/articles/hbos-harry-potter-reportedly-cost-a-whopping-200-million-for-its-first-season-alone",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797359524
-    },
-    {
       "title": "Google announces Lyria 4 music AI with more \"creative control\"",
       "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
       "source": "ARSTECHNICA",
@@ -282,25 +387,11 @@
       "timestamp": 1797356371
     },
     {
-      "title": "Everything We Saw in the Total War: Warhammer 40,000 Aeldari Faction Reveal",
-      "link": "https://www.ign.com/articles/everything-we-saw-in-the-total-war-warhammer-40000-aeldari-faction-reveal",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797355895
-    },
-    {
       "title": "Tesla gets green light to sell its assisted-driving software across the EU",
       "link": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
       "source": "TECHCRUNCH",
       "category": "tech",
       "timestamp": 1797355556
-    },
-    {
-      "title": "Vampire Crawlers Update 1.7.1 Out Now, Bringing Cross Save and More Achievements",
-      "link": "https://www.ign.com/articles/vampire-crawlers-update-171-out-now-bringing-cross-save-and-more-achievements",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797354699
     },
     {
       "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
@@ -373,13 +464,6 @@
       "timestamp": 1797347474
     },
     {
-      "title": "Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
-      "link": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1797346962
-    },
-    {
       "title": "Two asteroids snuggle close together | Space photo of the day for Dec. 15, 2026",
       "link": "https://www.space.com/space-exploration/asteroid-comet-missions/two-asteroids-snuggle-close-together-space-photo-of-the-day-for-dec-15-2026",
       "source": "SPACE",
@@ -406,13 +490,6 @@
       "source": "ARSTECHNICA",
       "category": "hacker",
       "timestamp": 1797345130
-    },
-    {
-      "title": "MetLife confirms data breach after November cyberattack",
-      "link": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1797344923
     },
     {
       "title": "Spurs vs. Cavaliers NBA picks: Victor Wembanyama included in my +127 parlay at DraftKings",
@@ -555,13 +632,6 @@
       "timestamp": 1797279161
     },
     {
-      "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
-      "link": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1797277647
-    },
-    {
       "title": "NBA rumors: Celtics, Warriors among five Anthony Davis suitors; could Knicks trade Karl-Anthony Towns?",
       "link": "https://www.cbssports.com/nba/news/nba-rumors-celtics-warriors-anthony-davis-knicks-trade-karl-anthony-towns/",
       "source": "CBSSPORTS",
@@ -597,81 +667,11 @@
       "timestamp": 1797267600
     },
     {
-      "title": "Spurs will get glimpse at future with Dylan Harper, Stephon Castle as they navigate life without De'Aaron Fox",
-      "link": "https://www.cbssports.com/nba/news/spurs-future-dylan-harper-stephon-castle-life-without-deaaron-fox/",
-      "source": "CBSSPORTS",
-      "category": "nba",
-      "timestamp": 1797267474
-    },
-    {
-      "title": "Sprawling panorama reveals Curiosity's big year on Mars | Space photo of the day for Dec. 14, 2026",
-      "link": "https://www.space.com/space-exploration/mars-rovers/sprawling-panorama-reveals-curiositys-big-year-on-mars-space-photo-of-the-day-for-dec-14-2026",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1797260400
-    },
-    {
-      "title": "Canon EOS R1 review: Is the Canon EOS R1 everything astrophotographers dream of?",
-      "link": "https://www.space.com/stargazing/skywatching-kit/canon-eos-r1-review-is-the-canon-eos-r1-everything-astrophotographers-dream-of",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1797256800
-    },
-    {
       "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
       "link": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
       "source": "SCIENCEDAILY",
       "category": "science",
       "timestamp": 1797253355
-    },
-    {
-      "title": "NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1797252878
-    },
-    {
-      "title": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1797245820
-    },
-    {
-      "title": "Diamonds aren’t forever at eight times the speed of sound",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1797221798
-    },
-    {
-      "title": "Scientists uncover a surprising reason why some children struggle with math",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261210215159.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1797213732
-    },
-    {
-      "title": "Widely used osteoarthritis drug just failed its biggest clinical test yet",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261212075400.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1797210502
-    },
-    {
-      "title": "Time itself may have a tiny flaw that no clock can escape",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1797167600
-    },
-    {
-      "title": "Global fossil fuel emissions are finally falling, but there’s a catch",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1797167455
     }
   ]
 }
