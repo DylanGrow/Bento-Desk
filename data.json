@@ -1,12 +1,229 @@
 {
-  "last_updated": 1797499945,
+  "last_updated": 1797524116,
   "items": [
     {
-      "title": "SpaceX launches classified mission to orbit for the U.S. Space Force (photos)",
+      "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
+      "link": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1797523200
+    },
+    {
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1797520876
+    },
+    {
+      "title": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
+      "link": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1797520490
+    },
+    {
+      "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
+      "link": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1797519600
+    },
+    {
+      "title": "Satellites spot hidden wildfires in the Amazon | Space photo of the day for Dec. 17, 2026",
+      "link": "https://www.space.com/astronomy/earth/satellites-spot-hidden-wildfires-in-the-amazon-space-photo-of-the-day-for-dec-17-2026",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1797519600
+    },
+    {
+      "title": "China Outright Bans GTA 6 From Livestreaming Sites, But Players Are Still Finding Workarounds",
+      "link": "https://www.ign.com/articles/china-bans-gta-6-livestreaming",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797518817
+    },
+    {
+      "title": "Spotify now lets users upload and stream their own audio across devices",
+      "link": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1797518361
+    },
+    {
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1797517822
+    },
+    {
+      "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
+      "link": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1797516645
+    },
+    {
+      "title": "The Legend of Zelda: Ocarina of Time for Switch 2 Is Down to an All-Time Low Price",
+      "link": "https://www.ign.com/articles/legend-of-zelda-ocarina-of-time-switch-2-all-time-low-price",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797516016
+    },
+    {
+      "title": "GTA 6 US Sales Performance Revealed, PS5 and Xbox Series X and S Boost Confirmed",
+      "link": "https://www.ign.com/articles/gta-6-us-sales-performance-revealed-ps5-and-xbox-series-x-and-s-boost-confirmed",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797516000
+    },
+    {
+      "title": "NBA rumors: Nikola Jokić was frustrated by Nuggets' slow start before Aaron Gordon trade",
+      "link": "https://www.cbssports.com/nba/news/nba-rumors-nikola-jokic-nuggets-free-agency-slow-start/",
+      "source": "CBSSPORTS",
+      "category": "nba",
+      "timestamp": 1797515460
+    },
+    {
+      "title": "Cybersecurity leaders are not alright",
+      "link": "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1797515100
+    },
+    {
+      "title": "'Sit Tight for the Official PC Version' — Nexus Mods Calls for Patience as GTA 6 Mod Clips Go Viral Across Social Media",
+      "link": "https://www.ign.com/articles/nexus-mods-encourages-gta-6-pc-patience",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797513905
+    },
+    {
+      "title": "Tabletop Simulator Just Went From 'Very Positive' To 'Overwhelmingly Negative' Steam Reviews — Here's Why",
+      "link": "https://www.ign.com/articles/tabletop-simulator-controversy-review-bombing-ai-allegations",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797513019
+    },
+    {
+      "title": "Science Corp. is making a \"living\" brain implant",
+      "link": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1797512401
+    },
+    {
+      "title": "ULA starts preparing Atlas V rocket for new Starliner mission to the ISS",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/ula-starts-preparing-atlas-v-rocket-for-new-starliner-mission-to-the-iss",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1797512400
+    },
+    {
+      "title": "TikTok Fined $2 Billion and Ordered to Remove 'Addictive Features' Such as Infinite Scroll in the EU",
+      "link": "https://www.ign.com/articles/tiktok-fined-2-billion-and-ordered-to-remove-addictive-features-such-as-infinite-scroll-in-the-eu",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797511580
+    },
+    {
+      "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1797509725
+    },
+    {
+      "title": "ESA member states approve 1% of funding required for human spaceflight program",
+      "link": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1797509724
+    },
+    {
+      "title": "Open models had a moment this year: Here's what you need to know about them.",
+      "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1797508805
+    },
+    {
+      "title": "Narnia: The Magician's Nephew Director Greta Gerwig Says Meryl Streep's Aslan Voice Is 'Just Her' and 'Not Treated,' as Fan Backlash Kicks In",
+      "link": "https://www.ign.com/articles/narnia-the-magicians-nephew-director-greta-gerwig-says-meryl-streeps-aslan-voice-is-just-her-and-not-treated-as-fan-backlash-kicks-in",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797508402
+    },
+    {
+      "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1797507789
+    },
+    {
+      "title": "GTA 6 Peggy Actor Steals Her Own Mobility Scooter and Gets Scared by an Iguana",
+      "link": "https://www.ign.com/articles/gta-6-peggy-actor-steals-her-own-mobility-scooter",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797506378
+    },
+    {
+      "title": "This immersive star projector gets you closer to space — now 20% off in this Walmart deal just in time for the Holidays",
+      "link": "https://www.space.com/stargazing/skywatching-kit/this-immersive-star-projector-gets-you-closer-to-space-now-20-percent-off-in-this-walmart-deal",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1797505741
+    },
+    {
+      "title": "Astronomers discover a first-of-its-kind stellar partnership between a 'dead star' and a 'failed star'",
+      "link": "https://www.space.com/astronomy/stars/astronomers-discover-a-first-of-its-kind-stellar-partnership-between-a-dead-star-and-a-failed-star",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1797505200
+    },
+    {
+      "title": "Denis Villeneuve Explains Why Robert Pattinson Is His Perfect Bond",
+      "link": "https://www.ign.com/articles/why-robert-pattinson-is-james-bond-denis-villeneuve",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797504964
+    },
+    {
+      "title": "Avengers: Secret Wars Reportedly Secures Imax Exclusivity for December 2027",
+      "link": "https://www.ign.com/articles/avengers-secret-wars-reportedly-secures-imax-exclusivity-for-december-2027",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797504239
+    },
+    {
+      "title": "'Form your own opinions. Get angry. Argue. Take ownership' — Joe Russo Issues Statement as Avengers: Doomsday Officially Becomes Worst-Rated MCU Movie",
+      "link": "https://www.ign.com/articles/form-your-own-opinions-get-angry-argue-take-ownership-joe-russo-issues-statement-as-avengers-doomsday-officially-becomes-worst-rated-mcu-movie",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797500401
+    },
+    {
+      "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1797495408
+    },
+    {
+      "title": "SpaceX launches classified mission to orbit for the U.S. Space Force (video, photos)",
       "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission",
       "source": "SPACE",
       "category": "space",
       "timestamp": 1797489528
+    },
+    {
+      "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1797486658
     },
     {
       "title": "Aaron Gordon trade grades: Nuggets go all-in on this season with no exit strategy; Clippers add valuable asset",
@@ -21,6 +238,20 @@
       "source": "TECHCRUNCH",
       "category": "tech",
       "timestamp": 1797483204
+    },
+    {
+      "title": "NASA’s Roman Space Telescope just captured 300 million stars in a single image",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1797476236
+    },
+    {
+      "title": "Ancient cave walls have been hiding human DNA for thousands of years",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1797473071
     },
     {
       "title": "Lakers vs. Timberwolves prediction, odds, NBA picks: Use the Polymarket promo code CBSSPORTS, get a $25 bonus",
@@ -86,13 +317,6 @@
       "timestamp": 1797463282
     },
     {
-      "title": "Blizzard Nerfs WoW Forever Raids and Acknowledges Skyrocketing Consumable Costs",
-      "link": "https://www.ign.com/articles/blizzard-nerfs-wow-forever-raids-and-acknowledges-skyrocketing-consumable-costs",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797463121
-    },
-    {
       "title": "'Star Trek' head Alex Kurtzman to depart, as Skydance eyes HBO to develop new prestige Trek series",
       "link": "https://www.space.com/entertainment/space-movies-shows/star-trek-head-alex-kurtzman-to-depart-as-skydance-eyes-hbo-to-develop-new-prestige-trek-series",
       "source": "SPACE",
@@ -121,39 +345,11 @@
       "timestamp": 1797460804
     },
     {
-      "title": "Path of Exile 2 Hasn't Even Been Out for a Week, but Grinding Gear Games Is Already Supporting It With a Long List of Fixes",
-      "link": "https://www.ign.com/articles/path-of-exile-2-hasnt-even-been-out-for-a-week-but-grinding-gear-games-is-already-supporting-it-with-a-long-list-of-fixes",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797460459
-    },
-    {
       "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
       "link": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
       "source": "TECHCRUNCH",
       "category": "tech",
       "timestamp": 1797460249
-    },
-    {
-      "title": "Halo Studios Boss Pierre Hintze Exits Developer Amid Franchise Shake-Ups",
-      "link": "https://www.ign.com/articles/halo-studios-boss-pierre-hintze-exits-developer-amidst-franchise-shake-ups",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797460087
-    },
-    {
-      "title": "Mega Man: Dual Override Gets April 23, 2027 Release Date",
-      "link": "https://www.ign.com/articles/mega-man-dual-override-gets-april-23-2027-release-date",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797459349
-    },
-    {
-      "title": "Use FanDuel promo code to get $200 bonus bets for Fresno State-South Alabama, Heat-Grizzlies NBA on Wednesday",
-      "link": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-fresno-state-south-alabama-heat-grizzlies-nba-on-wednesday/",
-      "source": "CBSSPORTS",
-      "category": "nba",
-      "timestamp": 1797458780
     },
     {
       "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -205,39 +401,11 @@
       "timestamp": 1797454134
     },
     {
-      "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
-      "link": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1797453608
-    },
-    {
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1797453600
-    },
-    {
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1797453487
-    },
-    {
       "title": "Today's top games to watch, best bets, odds: Mavericks vs. Nets, San Juan Bowl and more",
       "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-mavericks-vs-nets-san-juan-bowl-and-more/",
       "source": "CBSSPORTS",
       "category": "nba",
       "timestamp": 1797453020
-    },
-    {
-      "title": "Making embarrassing home videos is fun again, thanks to this mini camcorder",
-      "link": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1797452520
     },
     {
       "title": "Good night, moon: Lunar gravity affects human sleep patterns, study suggests",
@@ -254,34 +422,6 @@
       "timestamp": 1797450415
     },
     {
-      "title": "Ex-Bungie Creative Lead Returns to Halo Under Activision's Methodical Games",
-      "link": "https://www.ign.com/articles/ex-bungie-creative-lead-returns-to-halo-under-activisions-methodical-games",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797450050
-    },
-    {
-      "title": "Obsession Is Getting Two New Special Edition 4K Steelbooks",
-      "link": "https://www.ign.com/articles/obsession-is-getting-two-new-special-edition-4k-steelbooks",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797450016
-    },
-    {
-      "title": "Kai Cenat Convinced Robert Downey Jr. Tested Him For Possible Miles Morales Role After Viral Avengers: Doomsday Stream",
-      "link": "https://www.ign.com/articles/kai-cenat-convinced-robert-downey-jr-tested-him-for-possible-miles-morales-role-after-viral-avengers-doomsday-stream",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797448563
-    },
-    {
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1797448414
-    },
-    {
       "title": "A distant alien worlds could be 'faking' signs of habitability, fooling scientists in the hunt for life",
       "link": "https://www.space.com/astronomy/exoplanets/a-distant-alien-worlds-could-be-faking-signs-of-habitability-fooling-scientists-in-the-hunt-for-life",
       "source": "SPACE",
@@ -296,13 +436,6 @@
       "timestamp": 1797446854
     },
     {
-      "title": "World of Warcraft Forever's Hardcore Mode Launches February 4",
-      "link": "https://www.ign.com/articles/world-of-warcraft-forevers-hardcore-mode-launches-february-4",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797446707
-    },
-    {
       "title": "A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 2028",
       "link": "https://www.space.com/astronomy/mars/a-new-era-of-mars-science-company-to-launch-1st-fully-commercial-red-planet-orbiter-in-2028",
       "source": "SPACE",
@@ -310,25 +443,11 @@
       "timestamp": 1797445537
     },
     {
-      "title": "GTA 6 Has Already Been Beaten in Under 24 Hours",
-      "link": "https://www.ign.com/articles/gta-6-speedrun-world-record-any-percent",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797444655
-    },
-    {
       "title": "NBA blow-it-up rankings: How badly all 30 teams need to tear down their rosters and start over",
       "link": "https://www.cbssports.com/nba/news/nba-blow-it-up-rankings-2026-27/",
       "source": "CBSSPORTS",
       "category": "nba",
       "timestamp": 1797444439
-    },
-    {
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1797444000
     },
     {
       "title": "'War in space is not inevitable' despite weapons in orbit, head of US Space Command says",
@@ -345,13 +464,6 @@
       "timestamp": 1797443350
     },
     {
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1797442793
-    },
-    {
       "title": "Cavs in crisis: Cavaliers desperately need to shake it up, but there's no easy (or good) solution",
       "link": "https://www.cbssports.com/nba/news/cavaliers-shake-it-up-kenny-atkinson-donovan-mitchell-jarrett-allen-evan-mobley/",
       "source": "CBSSPORTS",
@@ -364,20 +476,6 @@
       "source": "SPACE",
       "category": "space",
       "timestamp": 1797440400
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang Reportedly Had Even More Affairs With Foreign Nationals",
-      "link": "https://www.ign.com/articles/nvidia-ceo-jensen-huang-reportedly-had-even-more-affairs-with-foreign-nationals",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797440203
-    },
-    {
-      "title": "DokeV Gets New Gameplay Trailer With Soccer, Baseball, and Water Gun Combat, Coming 2028",
-      "link": "https://www.ign.com/articles/dokev-new-gameplay-trailer-release-window",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797439695
     },
     {
       "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
@@ -513,39 +611,11 @@
       "timestamp": 1797373202
     },
     {
-      "title": "A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life",
-      "link": "https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1797372000
-    },
-    {
-      "title": "'Fallout' season 3 teaser trailer shows off the series' iconic giant robot, Liberty Prime (video)",
-      "link": "https://www.space.com/entertainment/space-movies-shows/fallout-season-3-teaser-trailer-shows-off-the-series-iconic-giant-robot-liberty-prime-video",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1797364800
-    },
-    {
       "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
       "link": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
       "source": "ARSTECHNICA",
       "category": "hacker",
       "timestamp": 1797363878
-    },
-    {
-      "title": "On this day in space! Dec. 15, 1612: An astronomer observes the Andromeda Galaxy with a telescope for the 1st time",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-15-2026",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1797363578
-    },
-    {
-      "title": "'Avengers: Doomsday': What is Battleworld?",
-      "link": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-what-is-battleworld",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1797361200
     },
     {
       "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
@@ -576,34 +646,6 @@
       "timestamp": 1797354212
     },
     {
-      "title": "Arctic saw record greening, worsening ocean acidification in 2026",
-      "link": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1797348808
-    },
-    {
-      "title": "The satellite launch market is broken—how might we fix it?",
-      "link": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1797346542
-    },
-    {
-      "title": "A majestic Aslan is front and center in new Magician's Nephew trailer",
-      "link": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1797345130
-    },
-    {
-      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
-      "link": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1797341427
-    },
-    {
       "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
       "link": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
       "source": "SCIENCEDAILY",
@@ -623,48 +665,6 @@
       "source": "SCIENCEDAILY",
       "category": "science",
       "timestamp": 1797337649
-    },
-    {
-      "title": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1797333663
-    },
-    {
-      "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1797331135
-    },
-    {
-      "title": "One of the biggest assumptions about dark matter may be wrong",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1797308788
-    },
-    {
-      "title": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1797306578
-    },
-    {
-      "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1797303237
-    },
-    {
-      "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1797253355
     }
   ]
 }
