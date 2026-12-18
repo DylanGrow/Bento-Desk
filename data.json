@@ -1,8 +1,85 @@
 {
-  "last_updated": 1797574323,
+  "last_updated": 1797601042,
   "items": [
     {
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "title": "Mystery radio signal from nearby star could be coming from a hidden planet",
+      "link": "https://www.space.com/astronomy/exoplanets/mystery-radio-signal-from-nearby-star-could-be-coming-from-a-hidden-planet",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1797598800
+    },
+    {
+      "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1797597654
+    },
+    {
+      "title": "Ancient Romans may have loved this mysterious plant into extinction",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1797595737
+    },
+    {
+      "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+      "link": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1797595201
+    },
+    {
+      "title": "How prehistoric poop may have changed life on Earth forever",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1797593568
+    },
+    {
+      "title": "December's full moon is the biggest of 2026 — but will you notice the difference?",
+      "link": "https://www.space.com/stargazing/decembers-full-moon-is-the-biggest-of-2026-but-will-you-notice-the-difference",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1797591600
+    },
+    {
+      "title": "Your voice may reveal how fast your brain and body are aging",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1797590859
+    },
+    {
+      "title": "GTA 6 Exploit Lets You Permanently Register a Tank, Or Any Other Restricted Vehicle of Your Choice",
+      "link": "https://www.ign.com/articles/gta-6-how-to-register-a-tank-forbidden-vehicles-exploit",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797585425
+    },
+    {
+      "title": "Why the Harry Potter TV Series Includes a Room at Hogwarts You Don’t See in the Movies",
+      "link": "https://www.ign.com/articles/why-the-harry-potter-tv-series-includes-a-room-at-hogwarts-you-dont-see-in-the-movies",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797573600
+    },
+    {
+      "title": "This australian frog has a hidden color-shifting superpower",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1797568079
+    },
+    {
+      "title": "Scientists discover a hidden threat to the Arctic’s elusive narwhals",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1797562457
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
       "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "source": "TECHCRUNCH",
       "category": "tech",
@@ -14,6 +91,13 @@
       "source": "TECHCRUNCH",
       "category": "tech",
       "timestamp": 1797555720
+    },
+    {
+      "title": "Antibiotic use from childhood linked to higher odds of IBS in young adulthood",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213035423.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1797554496
     },
     {
       "title": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
@@ -373,20 +457,6 @@
       "timestamp": 1797519600
     },
     {
-      "title": "HBO's Harry Potter Potions Classroom Was Built on a Mission: Impossible Set",
-      "link": "https://www.ign.com/articles/hbos-harry-potter-potions-classroom-was-built-on-a-mission-impossible-set",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797519600
-    },
-    {
-      "title": "China Outright Bans GTA 6 From Livestreaming Sites, But Players Are Still Finding Workarounds",
-      "link": "https://www.ign.com/articles/china-bans-gta-6-livestreaming",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797518817
-    },
-    {
       "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
       "link": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
       "source": "ARSTECHNICA",
@@ -569,13 +639,6 @@
       "timestamp": 1797450415
     },
     {
-      "title": "A distant alien worlds could be 'faking' signs of habitability, fooling scientists in the hunt for life",
-      "link": "https://www.space.com/astronomy/exoplanets/a-distant-alien-worlds-could-be-faking-signs-of-habitability-fooling-scientists-in-the-hunt-for-life",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1797447600
-    },
-    {
       "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
       "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
       "source": "ARSTECHNICA",
@@ -583,25 +646,11 @@
       "timestamp": 1797446854
     },
     {
-      "title": "A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 2028",
-      "link": "https://www.space.com/astronomy/mars/a-new-era-of-mars-science-company-to-launch-1st-fully-commercial-red-planet-orbiter-in-2028",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1797445537
-    },
-    {
       "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
       "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
       "source": "ARSTECHNICA",
       "category": "hacker",
       "timestamp": 1797443350
-    },
-    {
-      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-      "link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1797434096
     },
     {
       "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
@@ -623,55 +672,6 @@
       "source": "SCIENCEDAILY",
       "category": "science",
       "timestamp": 1797422600
-    },
-    {
-      "title": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1797421265
-    },
-    {
-      "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1797419560
-    },
-    {
-      "title": "Scientists discover the brain’s secret weapon against cancer",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1797390928
-    },
-    {
-      "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1797380364
-    },
-    {
-      "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1797339166
-    },
-    {
-      "title": "Earth’s oldest crystals are rewriting our planet’s origin story",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261212075415.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1797338227
-    },
-    {
-      "title": "This bizarre snail has been rocking the same hairdo for 99 million years",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261210215153.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1797337649
     }
   ]
 }
