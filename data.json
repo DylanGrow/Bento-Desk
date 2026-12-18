@@ -1,19 +1,201 @@
 {
-  "last_updated": 1797619035,
+  "last_updated": 1797633433,
   "items": [
     {
-      "title": "2027 NBA Mock Draft: Tyran Stokes maintains No. 1 spot, Illinois phenom Quentin Coleman jumps to No. 2",
-      "link": "https://www.cbssports.com/nba/news/nba-mock-draft-2027-tyran-stokes-quentin-coleman-caleb-holt/",
+      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1797633013
+    },
+    {
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1797632384
+    },
+    {
+      "title": "'Dune: Part Three' vs 'Dune: Messiah': The 5 biggest changes between the movie and the book",
+      "link": "https://www.space.com/entertainment/space-movies-shows/dune-part-three-vs-dune-messiah-the-5-biggest-changes-between-the-movie-and-the-book",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1797631200
+    },
+    {
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1797631171
+    },
+    {
+      "title": "Avengers: Doomsday Post-Credits Scene Hilariously Recreated by Theater Without Infinity Vision",
+      "link": "https://www.ign.com/articles/avengers-doomsday-post-credits-diy-theater-recreation",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797630129
+    },
+    {
+      "title": "Vampire Survivors Developer Poncle Suddenly Releases Vampire Party For Free on Steam",
+      "link": "https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797628668
+    },
+    {
+      "title": "Pacers put in major bind with Tyrese Haliburton expected to miss 'extended' time with another hamstring injury",
+      "link": "https://www.cbssports.com/nba/news/tyrese-haliburton-injury-update-timeline-hamstring-pacers/",
       "source": "CBSSPORTS",
       "category": "nba",
-      "timestamp": 1797618524
+      "timestamp": 1797628380
+    },
+    {
+      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+      "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1797628004
+    },
+    {
+      "title": "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1797627754
+    },
+    {
+      "title": "NASA tests SkyFall Mars helicopters in wind tunnel ahead of daring midair deployment (video)",
+      "link": "https://www.space.com/technology/aerospace/nasa-tests-skyfall-mars-helicopters-in-wind-tunnel-ahead-of-daring-midair-deployment-video",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1797627600
+    },
+    {
+      "title": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1797627102
+    },
+    {
+      "title": "State Department takes systems offline amid cybersecurity investigation",
+      "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1797626939
+    },
+    {
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1797626906
+    },
+    {
+      "title": "Today's top games to watch, best bets, odds: No. 9 Indiana at No. 8 BYU in CFP, Warriors at Raptors and more",
+      "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-no-9-indiana-at-no-8-byu-in-cfp-warriors-at-raptors-and-more/",
+      "source": "CBSSPORTS",
+      "category": "nba",
+      "timestamp": 1797625811
+    },
+    {
+      "title": "Avengers: Doomsday Breaks Box Office Record With $75 Million in Previews",
+      "link": "https://www.ign.com/articles/avengers-doomsday-breaks-box-office-record-with-75-million-in-previews",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797625117
+    },
+    {
+      "title": "Use DraftKings promo code to get $150 bonus bets for Indiana vs. BYU, College Football Playoff",
+      "link": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-indiana-byu-college-football-playoff/",
+      "source": "CBSSPORTS",
+      "category": "nba",
+      "timestamp": 1797624901
+    },
+    {
+      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Indiana-BYU, College Football Playoff picks",
+      "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-indiana-byu-college-football-playoff-picks/",
+      "source": "CBSSPORTS",
+      "category": "nba",
+      "timestamp": 1797624826
+    },
+    {
+      "title": "Simu Liu Says He Taught Angelina Jolie About League of Legends at an Avengers: Endgame Cast Dinner",
+      "link": "https://www.ign.com/articles/simu-liu-says-he-taught-angelina-jolie-about-league-of-legends-at-an-avengers-endgame-cast-dinner",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797624806
+    },
+    {
+      "title": "Use FanDuel promo code to claim $150 bonus bets for Indiana-BYU, College Football Playoff betting on Friday",
+      "link": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-claim-150-bonus-bets-indiana-byu-college-football-playoff-betting-friday/",
+      "source": "CBSSPORTS",
+      "category": "nba",
+      "timestamp": 1797624313
     },
     {
       "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Indiana vs. BYU, College Football Playoff predictions",
       "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-indiana-byu-college-football-playoff-predictions/",
       "source": "CBSSPORTS",
       "category": "nba",
-      "timestamp": 1797616857
+      "timestamp": 1797624040
+    },
+    {
+      "title": "The Nuggets are making moves for Nikola Jokić. Will the Warriors do the same for Stephen Curry?",
+      "link": "https://www.cbssports.com/nba/news/warriors-trade-rumors-nba-stephen-curry-nuggets-nikola-jokic/",
+      "source": "CBSSPORTS",
+      "category": "nba",
+      "timestamp": 1797623255
+    },
+    {
+      "title": "Foxfire is the key to this wooden necklace's green glow",
+      "link": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1797622803
+    },
+    {
+      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1797622150
+    },
+    {
+      "title": "The Star of Bethlehem may not have been a star at all  — or any other cosmic object",
+      "link": "https://www.space.com/astronomy/stars/the-star-of-bethlehem-may-not-have-been-a-star-at-all-or-any-other-cosmic-object",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1797620400
+    },
+    {
+      "title": "The James Webb Space Telescope is finally leading astronomers to the universe's first stars",
+      "link": "https://www.space.com/astronomy/james-webb-space-telescope/the-james-webb-space-telescope-is-finally-leading-astronomers-to-the-universes-first-stars",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1797620400
+    },
+    {
+      "title": "2027 NBA Mock Draft: Tyran Stokes maintains No. 1 spot, Illinois phenom Quentin Coleman jumps to No. 2",
+      "link": "https://www.cbssports.com/nba/news/nba-mock-draft-2027-tyran-stokes-quentin-coleman-caleb-holt/",
+      "source": "CBSSPORTS",
+      "category": "nba",
+      "timestamp": 1797620228
+    },
+    {
+      "title": "New Sony Patent Suggests PS6 May Go Even Harder on Ray Tracing",
+      "link": "https://www.ign.com/articles/new-sony-patent-suggests-ps6-may-go-even-harder-on-ray-tracing",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797619889
+    },
+    {
+      "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+      "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1797619314
     },
     {
       "title": "A precursor to the building blocks of life has turned up in the atmosphere of Saturn's moon Titan",
@@ -28,6 +210,13 @@
       "source": "ARSTECHNICA",
       "category": "hacker",
       "timestamp": 1797616772
+    },
+    {
+      "title": "Epic Games Pulls Palworld From Its Store and Cancels Fortnite Collab Because 'We Messed Something Up'",
+      "link": "https://www.ign.com/articles/epic-games-pulls-palworld-from-its-store-and-cancels-fortnite-collab-because-we-messed-something-up",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797616656
     },
     {
       "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
@@ -135,32 +324,11 @@
       "timestamp": 1797607739
     },
     {
-      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Alabama-Cincinnati, Indiana-BYU, college football",
-      "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-alabama-cincinnati-indiana-byu-college-football/",
-      "source": "CBSSPORTS",
-      "category": "nba",
-      "timestamp": 1797607646
-    },
-    {
-      "title": "Use DraftKings promo code to get $150 bonus bets for Alabama-Cincinnati, Indiana-BYU, College Football Playoff",
-      "link": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-alabama-cincinnati-indiana-byu-college-football-playoff/",
-      "source": "CBSSPORTS",
-      "category": "nba",
-      "timestamp": 1797607450
-    },
-    {
       "title": "2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks on December 18",
       "link": "https://www.cbssports.com/betting/news/2026-nba-betting-promos-4000-bonuses-top-online-betting-apps-sportsbooks-december-18/",
       "source": "CBSSPORTS",
       "category": "nba",
       "timestamp": 1797607030
-    },
-    {
-      "title": "Use FanDuel promo code to claim $150 bonus bets for Indiana-BYU, College Football Playoff betting on Friday",
-      "link": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-claim-150-bonus-bets-indiana-byu-college-football-playoff-betting-friday/",
-      "source": "CBSSPORTS",
-      "category": "nba",
-      "timestamp": 1797606874
     },
     {
       "title": "Judas Director Ken Levine on AI in Game Development: 'It Has No F*cking Idea What Fun Is'",
@@ -226,13 +394,6 @@
       "timestamp": 1797602400
     },
     {
-      "title": "'It Could Be Cool' — IO Interactive CEO Isn't Ruling Out a Crossover Between Lara Croft and James Bond",
-      "link": "https://www.ign.com/articles/it-could-be-cool-io-interactive-ceo-isnt-ruling-out-a-crossover-between-lara-croft-and-james-bond",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797602400
-    },
-    {
       "title": "College Football Playoff first-round picks; Thomas Castellanos cleared to play; Mike Evans injured",
       "link": "https://www.cbssports.com/college-football/news/college-football-playoff-picks-cfp-thomas-castellanos-texas-tech-49ers-chargers-tnf-mike-evans-injury/",
       "source": "CBSSPORTS",
@@ -289,20 +450,6 @@
       "timestamp": 1797590859
     },
     {
-      "title": "GTA 6 Exploit Lets You Permanently Register a Tank, Or Any Other Restricted Vehicle of Your Choice",
-      "link": "https://www.ign.com/articles/gta-6-how-to-register-a-tank-forbidden-vehicles-exploit",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797585425
-    },
-    {
-      "title": "Why the Harry Potter TV Series Includes a Room at Hogwarts You Don’t See in the Movies",
-      "link": "https://www.ign.com/articles/why-the-harry-potter-tv-series-includes-a-room-at-hogwarts-you-dont-see-in-the-movies",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797573600
-    },
-    {
       "title": "This australian frog has a hidden color-shifting superpower",
       "link": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
       "source": "SCIENCEDAILY",
@@ -345,25 +492,11 @@
       "timestamp": 1797552249
     },
     {
-      "title": "Letitia Wright Reveals 'Hella Fight Scenes' Were Cut From Avengers: Doomsday",
-      "link": "https://www.ign.com/articles/letitia-wright-reveals-hella-fight-scenes-were-cut-from-avengers-doomsday",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797551489
-    },
-    {
       "title": "Kings landing spots: Best fits as Sacramento reportedly takes calls on Domantas Sabonis, Zach LaVine, more",
       "link": "https://www.cbssports.com/nba/news/kings-landing-spots-best-fits-domantas-sabonis-zach-lavine-more/",
       "source": "CBSSPORTS",
       "category": "nba",
       "timestamp": 1797550193
-    },
-    {
-      "title": "'I Don't Pander to Them' — RGG Boss Masayoshi Yokoyama Sparks Backlash Over Comments About Female Yakuza Fans",
-      "link": "https://www.ign.com/articles/i-dont-pander-to-them-rgg-boss-masayoshi-yokoyama-sparks-backlash-over-comments-about-female-yakuza-fans",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797549770
     },
     {
       "title": "NBA expansion: Explaining new draft, roster-building proposals as votes on Las Vegas, Seattle franchises near",
@@ -378,13 +511,6 @@
       "source": "TECHCRUNCH",
       "category": "tech",
       "timestamp": 1797548145
-    },
-    {
-      "title": "Paradox Reportedly Tells Employees 'AI is Mandatory' After Crusader Kings 3 DLC Controversy",
-      "link": "https://www.ign.com/articles/paradox-reportedly-tells-employees-ai-is-mandatory-after-crusader-kings-3-dlc-controversy",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797547563
     },
     {
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
@@ -457,13 +583,6 @@
       "timestamp": 1797539419
     },
     {
-      "title": "This stunning sci-fi short about an alien and an astronaut will break your heart in just 11 minutes (video)",
-      "link": "https://www.space.com/entertainment/space-movies-shows/this-stunning-sci-fi-short-about-an-alien-and-an-astronaut-will-break-your-heart-in-just-11-minutes-video",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1797537600
-    },
-    {
       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
       "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
       "source": "TECHCRUNCH",
@@ -478,18 +597,11 @@
       "timestamp": 1797537087
     },
     {
-      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "title": "Small pipes could be a big business — if Autofac can automate it",
       "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
       "source": "TECHCRUNCH",
       "category": "tech",
       "timestamp": 1797535832
-    },
-    {
-      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-      "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1797535102
     },
     {
       "title": "Google Finance lands on iPhone with a dedicated iOS app",
@@ -497,104 +609,6 @@
       "source": "TECHCRUNCH",
       "category": "tech",
       "timestamp": 1797534089
-    },
-    {
-      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
-      "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1797533185
-    },
-    {
-      "title": "Luka Dončić's 'absurd' first quarter breaks Kobe Bryant's Lakers record, makes point guard history",
-      "link": "https://www.cbssports.com/nba/news/luka-doncic-first-quarter-lakers-record-kobe-bryant-timberwolves/",
-      "source": "CBSSPORTS",
-      "category": "nba",
-      "timestamp": 1797532463
-    },
-    {
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
-      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1797532177
-    },
-    {
-      "title": "Lovable now lets you vibe-code native iOS and Android apps",
-      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1797530975
-    },
-    {
-      "title": "Meta’s Muse wants to be the voice of your app",
-      "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1797530431
-    },
-    {
-      "title": "Claude will now let you trigger tasks and write emails by voice",
-      "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1797530408
-    },
-    {
-      "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
-      "link": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1797530229
-    },
-    {
-      "title": "Aaron Gordon's Nuggets tenure should be remembered as one of the all-time great player transformations",
-      "link": "https://www.cbssports.com/nba/news/aaron-gordon-nuggets-all-time-great-player-transformations-nikola-jokic/",
-      "source": "CBSSPORTS",
-      "category": "nba",
-      "timestamp": 1797528642
-    },
-    {
-      "title": "Powerful Ariane 6 rocket launching European weather satellite to orbit today: Watch it live",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1797528547
-    },
-    {
-      "title": "Caution: That typeface could be hazardous to your driving",
-      "link": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1797526993
-    },
-    {
-      "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
-      "link": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1797526298
-    },
-    {
-      "title": "NBA rumors: Latest on Anthony Davis trade speculation, plus what could be next for Aaron Gordon",
-      "link": "https://www.cbssports.com/nba/news/nba-trade-rumors-anthony-davis-wizards-sixers-celtics-aaron-gordon-clippers-kawhi-leonard/",
-      "source": "CBSSPORTS",
-      "category": "nba",
-      "timestamp": 1797523181
-    },
-    {
-      "title": "Satellites spot hidden wildfires in the Amazon | Space photo of the day for Dec. 17, 2026",
-      "link": "https://www.space.com/astronomy/earth/satellites-spot-hidden-wildfires-in-the-amazon-space-photo-of-the-day-for-dec-17-2026",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1797519600
-    },
-    {
-      "title": "ULA starts preparing Atlas V rocket for new Starliner mission to the ISS",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/ula-starts-preparing-atlas-v-rocket-for-new-starliner-mission-to-the-iss",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1797512400
     },
     {
       "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
@@ -609,20 +623,6 @@
       "source": "SCIENCEDAILY",
       "category": "science",
       "timestamp": 1797507789
-    },
-    {
-      "title": "This immersive star projector gets you closer to space — now 20% off in this Walmart deal just in time for the Holidays",
-      "link": "https://www.space.com/stargazing/skywatching-kit/this-immersive-star-projector-gets-you-closer-to-space-now-20-percent-off-in-this-walmart-deal",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1797505741
-    },
-    {
-      "title": "Astronomers discover a first-of-its-kind stellar partnership between a 'dead star' and a 'failed star'",
-      "link": "https://www.space.com/astronomy/stars/astronomers-discover-a-first-of-its-kind-stellar-partnership-between-a-dead-star-and-a-failed-star",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1797505200
     },
     {
       "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
