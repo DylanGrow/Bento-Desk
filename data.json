@@ -1,6 +1,27 @@
 {
-  "last_updated": 1797665132,
+  "last_updated": 1797688165,
   "items": [
+    {
+      "title": "SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1797685200
+    },
+    {
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1797682532
+    },
+    {
+      "title": "Doomsday is here! 5 sci-fi movies where the world actually does end",
+      "link": "https://www.space.com/entertainment/space-movies-shows/doomsday-is-here-5-sci-fi-movies-where-the-world-actually-does-end",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1797678000
+    },
     {
       "title": "Honeybee semen contains a secret weapon against a deadly parasite",
       "link": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
@@ -555,20 +576,6 @@
       "timestamp": 1797545796
     },
     {
-      "title": "On this day in space! Dec. 17, 2012: NASA's twin GRAIL spacecraft crash into the moon after running out of fuel",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-dec-17-2012-nasas-twin-grail-spacecraft-crash-into-the-moon-after-running-out-of-fuel",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1797544629
-    },
-    {
-      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-      "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1797543945
-    },
-    {
       "title": "Kawhi Leonard injury update: Raptors star undergoes knee surgery, return to court unclear",
       "link": "https://www.cbssports.com/nba/news/kawhi-leonard-injury-update-raptors-knee-surgery/",
       "source": "CBSSPORTS",
@@ -581,13 +588,6 @@
       "source": "TECHCRUNCH",
       "category": "tech",
       "timestamp": 1797541428
-    },
-    {
-      "title": "'Dune: Part 3' wraps up Denis Villeneuve's trilogy, but it was nearly directed by another famous filmmaker",
-      "link": "https://www.space.com/entertainment/space-movies-shows/dune-part-3-wraps-up-denis-villeneuves-trilogy-but-it-was-nearly-directed-by-another-famous-filmmaker",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1797541200
     },
     {
       "title": "Mercor acknowledges customers paused projects after security incident",
