@@ -1,6 +1,34 @@
 {
-  "last_updated": 1797645164,
+  "last_updated": 1797665132,
   "items": [
+    {
+      "title": "Honeybee semen contains a secret weapon against a deadly parasite",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1797653500
+    },
+    {
+      "title": "Cybersecurity leaders are not alright",
+      "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1797648300
+    },
+    {
+      "title": "How powerful forces near Japan helped rip Baja California away from Mexico",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
+      "source": "SCIENCEDAILY",
+      "category": "science",
+      "timestamp": 1797647719
+    },
+    {
+      "title": "Halo Movie and Warcraft TV Show Confirmed as Xbox Partners With Skydance",
+      "link": "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797647134
+    },
     {
       "title": "What Colossal didn’t say about its dire wolves",
       "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
@@ -14,13 +42,6 @@
       "source": "CBSSPORTS",
       "category": "nba",
       "timestamp": 1797641016
-    },
-    {
-      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Indiana-BYU, College Football Playoff picks",
-      "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-indiana-byu-college-football-playoff-picks/",
-      "source": "CBSSPORTS",
-      "category": "nba",
-      "timestamp": 1797640276
     },
     {
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -168,13 +189,6 @@
       "source": "IGN",
       "category": "gaming",
       "timestamp": 1797625117
-    },
-    {
-      "title": "Use DraftKings promo code to get $150 bonus bets for Indiana vs. BYU, College Football Playoff",
-      "link": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-indiana-byu-college-football-playoff/",
-      "source": "CBSSPORTS",
-      "category": "nba",
-      "timestamp": 1797624901
     },
     {
       "title": "Simu Liu Says He Taught Angelina Jolie About League of Legends at an Avengers: Endgame Cast Dinner",
@@ -408,13 +422,6 @@
       "timestamp": 1797606000
     },
     {
-      "title": "Dune: Part 3 and Dune Trilogy Are Up for Preorder, Including 4K Steelbook And Library Case Editions",
-      "link": "https://www.ign.com/articles/dune-part-3-and-dune-trilogy-where-to-buy",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797605012
-    },
-    {
       "title": "Incoming coronal mass ejection could spark northern lights across parts of the US this weekend — here's when to look",
       "link": "https://www.space.com/stargazing/auroras/incoming-coronal-mass-ejection-could-spark-northern-lights-across-parts-of-the-us-this-weekend-heres-when-to-look",
       "source": "SPACE",
@@ -604,11 +611,18 @@
       "timestamp": 1797539419
     },
     {
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1797537341
+      "title": "Luka Dončić's 'absurd' first quarter breaks Kobe Bryant's Lakers record, makes point guard history",
+      "link": "https://www.cbssports.com/nba/news/luka-doncic-first-quarter-lakers-record-kobe-bryant-timberwolves/",
+      "source": "CBSSPORTS",
+      "category": "nba",
+      "timestamp": 1797532463
+    },
+    {
+      "title": "Aaron Gordon's Nuggets tenure should be remembered as one of the all-time great player transformations",
+      "link": "https://www.cbssports.com/nba/news/aaron-gordon-nuggets-all-time-great-player-transformations-nikola-jokic/",
+      "source": "CBSSPORTS",
+      "category": "nba",
+      "timestamp": 1797528642
     },
     {
       "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
@@ -658,20 +672,6 @@
       "source": "SCIENCEDAILY",
       "category": "science",
       "timestamp": 1797424712
-    },
-    {
-      "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1797423343
-    },
-    {
-      "title": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214013827.htm",
-      "source": "SCIENCEDAILY",
-      "category": "science",
-      "timestamp": 1797422600
     }
   ]
 }
