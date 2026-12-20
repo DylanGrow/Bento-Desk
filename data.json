@@ -1,6 +1,41 @@
 {
-  "last_updated": 1797785222,
+  "last_updated": 1797798363,
   "items": [
+    {
+      "title": "The underrated pleasures of an internet radio",
+      "link": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1797791640
+    },
+    {
+      "title": "Avengers: Doomsday Defies Negative Reviews With Biggest Opening Weekend in Domestic Box Office History at $365 Million",
+      "link": "https://www.ign.com/articles/avengers-doomsday-defies-negative-reviews-with-biggest-opening-weekend-in-domestic-box-office-history-at-365-million",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797788713
+    },
+    {
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1797787594
+    },
+    {
+      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+      "link": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1797786300
+    },
+    {
+      "title": "'We Don't All Want to F**king Die' — Timothée Chalamet Closes SNL Gig by Calling for AI Guardrails",
+      "link": "https://www.ign.com/articles/we-dont-all-want-to-fking-die-timothee-chalamet-closes-snl-gig-calling-for-ai-guardrails",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797785409
+    },
     {
       "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
       "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
@@ -401,13 +436,6 @@
       "timestamp": 1797625117
     },
     {
-      "title": "Simu Liu Says He Taught Angelina Jolie About League of Legends at an Avengers: Endgame Cast Dinner",
-      "link": "https://www.ign.com/articles/simu-liu-says-he-taught-angelina-jolie-about-league-of-legends-at-an-avengers-endgame-cast-dinner",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797624806
-    },
-    {
       "title": "The Nuggets are making moves for Nikola Jokić. Will the Warriors do the same for Stephen Curry?",
       "link": "https://www.cbssports.com/nba/news/warriors-trade-rumors-nba-stephen-curry-nuggets-nikola-jokic/",
       "source": "CBSSPORTS",
@@ -450,13 +478,6 @@
       "timestamp": 1797620228
     },
     {
-      "title": "New Sony Patent Suggests PS6 May Go Even Harder on Ray Tracing",
-      "link": "https://www.ign.com/articles/new-sony-patent-suggests-ps6-may-go-even-harder-on-ray-tracing",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797619889
-    },
-    {
       "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
       "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
       "source": "ARSTECHNICA",
@@ -485,13 +506,6 @@
       "timestamp": 1797614632
     },
     {
-      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-      "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1797613455
-    },
-    {
       "title": "Anthropic wants to solve biology. It needs scientists’ help.",
       "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
       "source": "ARSTECHNICA",
@@ -518,13 +532,6 @@
       "source": "CBSSPORTS",
       "category": "nba",
       "timestamp": 1797609933
-    },
-    {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1797609600
     },
     {
       "title": "What's next for Nuggets, Clippers after Aaron Gordon trade? Why several more deals could be on the horizon",
@@ -588,13 +595,6 @@
       "source": "SCIENCEDAILY",
       "category": "science",
       "timestamp": 1797562457
-    },
-    {
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1797557545
     },
     {
       "title": "Antibiotic use from childhood linked to higher odds of IBS in young adulthood",
