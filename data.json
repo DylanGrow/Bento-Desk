@@ -1,6 +1,48 @@
 {
-  "last_updated": 1797798363,
+  "last_updated": 1797811766,
   "items": [
+    {
+      "title": "Avengers: Doomsday's Russo Brothers Would Contradict Each Other While Directing, Stars Say",
+      "link": "https://www.ign.com/articles/avengers-doomsdays-russo-brothers-would-contradict-each-other-while-directing-stars-say",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797807880
+    },
+    {
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1797803322
+    },
+    {
+      "title": "Denis Villeneuve Says 'I Don't Judge Filmmakers Who Are Using AI,' Confirms None Was Used in Dune: Part 3",
+      "link": "https://www.ign.com/articles/denis-villeneuve-says-i-dont-judge-filmmakers-who-are-using-ai-confirms-none-was-used-in-dune-part-3",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797802475
+    },
+    {
+      "title": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1797802181
+    },
+    {
+      "title": "US Senate passes new chip export controls",
+      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1797800706
+    },
+    {
+      "title": "Kevin Feige Admits the MCU's Interconnectivity Is 'Our Gift and Our Curse' Amid 'Homework' Criticisms",
+      "link": "https://www.ign.com/articles/kevin-feige-admits-the-mcus-interconnectivity-is-our-gift-and-our-curse-amid-homework-criticisms",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797797221
+    },
     {
       "title": "The underrated pleasures of an internet radio",
       "link": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
@@ -205,7 +247,7 @@
       "timestamp": 1797700998
     },
     {
-      "title": "SpaceX Starship Flight 16 live updates: SpaceX eyes weather for Starship launch today",
+      "title": "SpaceX Starship Flight 16 live updates: Starship launch now set for Dec. 21 after abort",
       "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt",
       "source": "SPACE",
       "category": "space",
@@ -233,7 +275,7 @@
       "timestamp": 1797692400
     },
     {
-      "title": "Watch SpaceX launch its Starship megarocket on Flight 16 test today (livestream schedule)",
+      "title": "Watch SpaceX launch its Starship Flight 16 megarocket on Dec. 21 after pad abort (livestream schedule)",
       "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
       "source": "SPACE",
       "category": "space",
@@ -359,20 +401,6 @@
       "timestamp": 1797631171
     },
     {
-      "title": "Avengers: Doomsday Post-Credits Scene Hilariously Recreated by Theater Without Infinity Vision",
-      "link": "https://www.ign.com/articles/avengers-doomsday-post-credits-diy-theater-recreation",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797630129
-    },
-    {
-      "title": "Vampire Survivors Developer Poncle Suddenly Releases Vampire Party for Free on Steam",
-      "link": "https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797628668
-    },
-    {
       "title": "Pacers put in major bind with Tyrese Haliburton expected to miss 'extended' time with another hamstring injury",
       "link": "https://www.cbssports.com/nba/news/tyrese-haliburton-injury-update-timeline-hamstring-pacers/",
       "source": "CBSSPORTS",
@@ -401,7 +429,7 @@
       "timestamp": 1797627600
     },
     {
-      "title": "What time will SpaceX launch Starship Flight 16 on double landing test today? (Full mission timeline)",
+      "title": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 21? (Full mission timeline)",
       "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
       "source": "SPACE",
       "category": "space",
@@ -415,25 +443,11 @@
       "timestamp": 1797626939
     },
     {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1797626906
-    },
-    {
       "title": "Today's top games to watch, best bets, odds: No. 9 Indiana at No. 8 BYU in CFP, Warriors at Raptors and more",
       "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-no-9-indiana-at-no-8-byu-in-cfp-warriors-at-raptors-and-more/",
       "source": "CBSSPORTS",
       "category": "nba",
       "timestamp": 1797625811
-    },
-    {
-      "title": "Avengers: Doomsday Breaks Box Office Record With $75 Million in Previews",
-      "link": "https://www.ign.com/articles/avengers-doomsday-breaks-box-office-record-with-75-million-in-previews",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797625117
     },
     {
       "title": "The Nuggets are making moves for Nikola Jokić. Will the Warriors do the same for Stephen Curry?",
@@ -450,22 +464,8 @@
       "timestamp": 1797622803
     },
     {
-      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-      "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1797622150
-    },
-    {
       "title": "The Star of Bethlehem may not have been a star at all  — or any other cosmic object",
       "link": "https://www.space.com/astronomy/stars/the-star-of-bethlehem-may-not-have-been-a-star-at-all-or-any-other-cosmic-object",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1797620400
-    },
-    {
-      "title": "The James Webb Space Telescope is finally leading astronomers to the universe's first stars",
-      "link": "https://www.space.com/astronomy/james-webb-space-telescope/the-james-webb-space-telescope-is-finally-leading-astronomers-to-the-universes-first-stars",
       "source": "SPACE",
       "category": "space",
       "timestamp": 1797620400
