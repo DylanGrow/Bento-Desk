@@ -1,6 +1,69 @@
 {
-  "last_updated": 1797917262,
+  "last_updated": 1797946020,
   "items": [
+    {
+      "title": "This newly discovered ancient star is a mysterious Christmas present for astronomers",
+      "link": "https://www.space.com/astronomy/stars/this-newly-discovered-ancient-star-is-a-mysterious-christmas-present-for-astronomers",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1797944400
+    },
+    {
+      "title": "Like Mass Effect, Everyone is Playing Exodus Like a Good Guy",
+      "link": "https://www.ign.com/articles/exodus-demo-player-stats-good-options",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797944216
+    },
+    {
+      "title": "The Legend of Zelda Nintendo Direct LIVE: Debut Trailer for Live-Action Movie and Everything Announced",
+      "link": "https://www.ign.com/articles/the-legend-of-zelda-movie-nintendo-direct-first-look-trailer",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797943977
+    },
+    {
+      "title": "Modders Behind Popular Crusader Kings 3 Overhauls Protest Paradox AI Push",
+      "link": "https://www.ign.com/articles/crusader-kings-3-overhaul-devs-no-ai",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797940988
+    },
+    {
+      "title": "Some Marvel Fans Are Upset With How Avengers: Doomsday Treated Peggy Carter",
+      "link": "https://www.ign.com/articles/peggy-carter-character-debate-avengers-doomsday",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797938870
+    },
+    {
+      "title": "SpaceX will try to recover Starship upper stage today, wrapping up epic double-catch Flight 16: Watch it live",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-upper-stage-chopsticks-catch-starbase",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1797937200
+    },
+    {
+      "title": "The GTA 6 Mapping Project Is Over, but for the People Behind It, the Work Has Only Just Begun",
+      "link": "https://www.ign.com/articles/the-gta-6-mapping-project-is-over-but-for-the-people-behind-it-the-work-has-only-just-begun",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797936831
+    },
+    {
+      "title": "Person Who Used ChatGPT to Clone Indie Dev's Game in 20 Minutes Says He Wanted to Teach Him a Lesson for Being anti-AI",
+      "link": "https://www.ign.com/articles/person-who-used-chatgpt-to-clone-indie-devs-game-in-20-minutes-says-he-wanted-to-teach-him-a-lesson-for-being-anti-ai",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797934517
+    },
+    {
+      "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+      "link": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1797911379
+    },
     {
       "title": "NASA working to fix faulty cooling unit on the International Space Station",
       "link": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station",
@@ -191,13 +254,6 @@
       "timestamp": 1797883188
     },
     {
-      "title": "No, the WoW Token Isn't Coming to World of Warcraft Forever – Not Yet, at Least",
-      "link": "https://www.ign.com/articles/no-the-wow-token-isnt-coming-to-world-of-warcraft-forever-not-yet-at-least",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797882267
-    },
-    {
       "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
       "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
       "source": "TECHCRUNCH",
@@ -219,34 +275,6 @@
       "timestamp": 1797880084
     },
     {
-      "title": "Popular Avengers: Doomsday Theory Explains How One Character Might Return in Secret Wars",
-      "link": "https://www.ign.com/articles/popular-avengers-doomsday-theory-explains-how-one-character-might-return-in-secret-wars",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797879586
-    },
-    {
-      "title": "The First-Ever Nitrate Games Indie Showcase to Debut in March 2027",
-      "link": "https://www.ign.com/articles/the-first-ever-nitrate-games-indie-showcase-to-debut-in-march-2027",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797879531
-    },
-    {
-      "title": "Man of Tomorrow Star David Corenswet Teases 'Horror Elements' for Sequel Film",
-      "link": "https://www.ign.com/articles/man-of-tomorrow-star-david-corenswet-teases-horror-elements-for-sequel-film",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797879375
-    },
-    {
-      "title": "Dungeon Crawler Carl Is Getting a Feature Film Directed by Taika Waititi",
-      "link": "https://www.ign.com/articles/dungeon-crawler-carl-is-getting-a-feature-film-directed-by-taika-waititi",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797877719
-    },
-    {
       "title": "Another AI employee leaves Google over frontier pacing concerns",
       "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
       "source": "TECHCRUNCH",
@@ -266,13 +294,6 @@
       "source": "SPACE",
       "category": "space",
       "timestamp": 1797876000
-    },
-    {
-      "title": "US District Judge Sides With PlayStation Over Tariff Refunds, and It's Unfortunately Not Surprising",
-      "link": "https://www.ign.com/articles/judge-rules-that-playstation-customers-arent-owed-tariff-refunds",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797875824
     },
     {
       "title": "Proton takes on Google Translate with a privacy-focused translation service",
@@ -520,13 +541,6 @@
       "timestamp": 1797764400
     },
     {
-      "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1797742800
-    },
-    {
       "title": "Gary Trent Jr. investigation: Bucks stripped of two first-round picks, fined $15M for circumventing salary cap",
       "link": "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-salary-cap-circumvention/",
       "source": "CBSSPORTS",
@@ -560,13 +574,6 @@
       "source": "CBSSPORTS",
       "category": "nba",
       "timestamp": 1797707409
-    },
-    {
-      "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1797702309
     },
     {
       "title": "South Pole Telescope reveals the clearest map yet of the invisible universe",
@@ -609,13 +616,6 @@
       "source": "SCIENCEDAILY",
       "category": "science",
       "timestamp": 1797647719
-    },
-    {
-      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
-      "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1797636182
     },
     {
       "title": "Pacers put in major bind with Tyrese Haliburton expected to miss 'extended' time with another hamstring injury",
