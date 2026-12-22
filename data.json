@@ -1,6 +1,55 @@
 {
-  "last_updated": 1797895568,
+  "last_updated": 1797917262,
   "items": [
+    {
+      "title": "NASA working to fix faulty cooling unit on the International Space Station",
+      "link": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station",
+      "source": "SPACE",
+      "category": "space",
+      "timestamp": 1797907773
+    },
+    {
+      "title": "Avengers: Doomsday Is Getting All Kinds of Fan-Made Deleted Scenes Thanks to AI Slop Videos",
+      "link": "https://www.ign.com/articles/avengers-doomsday-is-getting-all-kinds-of-fan-made-deleted-scenes-thanks-to-ai-slop-videos",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797904057
+    },
+    {
+      "title": "'I Don't Want to Be Harry Again' — Daniel Radcliffe Has No 'Desire' to Return in The Cursed Child Broadway Play",
+      "link": "https://www.ign.com/articles/i-dont-want-to-be-harry-again-daniel-radcliffe-has-no-desire-to-return-in-the-cursed-child-broadway-play",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797903800
+    },
+    {
+      "title": "Disney Doesn’t Want the Public to Know Exactly How Much Avengers: Doomsday Cost to Make",
+      "link": "https://www.ign.com/articles/disney-doesnt-want-the-public-to-know-exactly-how-much-avengers-doomsday-cost-to-make",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797901599
+    },
+    {
+      "title": "Avengers: Doomsday Is Being Picked Apart for Plot Holes by Marvel Fans",
+      "link": "https://www.ign.com/articles/avengers-doomsday-is-being-picked-apart-for-plot-holes-by-marvel-fans",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797899489
+    },
+    {
+      "title": "Avengers: Doomsday Post-Credits Scene Now Reportedly Included in All Showings, Not Just Infinity Vision",
+      "link": "https://www.ign.com/articles/avengers-doomsday-post-credits-scene-now-reportedly-included-in-all-showings-not-just-infinity-vision",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797895658
+    },
+    {
+      "title": "Avengers: Doomsday Plot Is a Little Too Similar to Super Smash Bros. Brawl's Story Mode, Fans Say",
+      "link": "https://www.ign.com/articles/avengers-doomsday-plot-is-a-little-too-similar-to-super-smash-bros-brawls-story-mode-fans-say",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1797894667
+    },
     {
       "title": "Kevin Durant loses lifetime Nike deal over investment in youth basketball league, per report",
       "link": "https://www.cbssports.com/nba/news/kevin-durant-nike-lifetime-deal-youth-basketball-league/",
@@ -226,20 +275,6 @@
       "timestamp": 1797875824
     },
     {
-      "title": "Most GTA 6 Players Are Taking Their Time, With Just 11% of Fans Beating the Story",
-      "link": "https://www.ign.com/articles/gta-6-main-story-completion-rate-low",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797875710
-    },
-    {
-      "title": "GTA 6: Where to Find Those Gray Sweatpants for Jason",
-      "link": "https://www.ign.com/articles/gta-6-where-to-find-those-gray-sweatpants-for-jason",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797875536
-    },
-    {
       "title": "Proton takes on Google Translate with a privacy-focused translation service",
       "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
       "source": "TECHCRUNCH",
@@ -296,25 +331,11 @@
       "timestamp": 1797868833
     },
     {
-      "title": "Doom Devs Did Indeed Briefly Explore a Perfect Dark Game Idea",
-      "link": "https://www.ign.com/articles/doom-devs-did-indeed-briefly-explore-a-perfect-dark-game-idea",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797868800
-    },
-    {
       "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
       "link": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/",
       "source": "ARSTECHNICA",
       "category": "hacker",
       "timestamp": 1797866350
-    },
-    {
-      "title": "BioShock Creator Ken Levine 'Wasn't Stunned' Microsoft Discarded Arkane Studios",
-      "link": "https://www.ign.com/articles/bioshock-creator-ken-levine-wasnt-stunned-microsoft-discarded-arkane-studios",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797865500
     },
     {
       "title": "Hubble watches a star explode | Space photo of the day for Dec. 21, 2026",
@@ -329,13 +350,6 @@
       "source": "TECHCRUNCH",
       "category": "tech",
       "timestamp": 1797865000
-    },
-    {
-      "title": "Astartes 2 Shows the Immense Scale of a Space Hulk in a Way Warhammer 40,000 Never Has Before",
-      "link": "https://www.ign.com/articles/astartes-2-shows-the-immense-scale-of-a-space-hulk-in-a-way-warhammer-40000-never-has-before",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797864985
     },
     {
       "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
@@ -385,13 +399,6 @@
       "source": "CBSSPORTS",
       "category": "nba",
       "timestamp": 1797860542
-    },
-    {
-      "title": "Inside the Rapidly Evolving World of GTA 6 Speedrunning",
-      "link": "https://www.ign.com/articles/inside-the-rapidly-evolving-world-of-gta-6-speedrunning",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1797859300
     },
     {
       "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
@@ -560,13 +567,6 @@
       "source": "SPACE",
       "category": "space",
       "timestamp": 1797702309
-    },
-    {
-      "title": "SpaceX Starship Flight 16 live updates: Starship deploys all 24 Starlink V3 satellites, passes orbital check",
-      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-21-2026-starship-launch-double-landing-attempt",
-      "source": "SPACE",
-      "category": "space",
-      "timestamp": 1797694890
     },
     {
       "title": "South Pole Telescope reveals the clearest map yet of the invisible universe",
