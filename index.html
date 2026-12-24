@@ -629,6 +629,60 @@
     #scroll-sentinel {
       height: 40px;
     }
+  
+    /* COMMAND DESK REDESIGN */
+    :root{--bg:#080b0c;--panel:#101617;--panel2:#141d1e;--text:#e8efec;--dim:#82918c;--border:#24302e;--c1:#b8f36b;--c2:#69d5c5;--font:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    body{background:radial-gradient(ellipse at 48% -20%,#1b2a25 0%,transparent 48%),var(--bg);font-family:var(--font);letter-spacing:-.01em}
+    #top-bar{padding:16px clamp(16px,3vw,42px);background:rgba(8,11,12,.94);backdrop-filter:blur(16px);border-color:var(--border)}
+    .brand{font-size:18px;letter-spacing:.12em;color:var(--c1)}
+    #ddg-search{border-radius:10px;background:var(--panel2);min-width:min(360px,42vw)}
+    #ddg-search input{width:100%;font:inherit}
+    #ddg-search button{color:var(--c1);background:transparent}
+    .weather-button,.theme-toggle{color:var(--text);border:1px solid var(--border);border-radius:10px;padding:8px 11px;background:var(--panel)}
+    .search-container{padding:14px clamp(16px,3vw,42px);background:transparent;border:0;position:static}
+    .search-input{max-width:720px;background:#111918;border-color:#293735;border-radius:11px;padding:13px 16px;font:inherit}
+    .filter-chips{padding:4px clamp(16px,3vw,42px) 16px;background:transparent;border:0;position:static;gap:7px}
+    .chip{border-radius:8px;background:#111918;border-color:#263330;padding:8px 13px;font-weight:600}
+    .chip.active{background:var(--c1);color:#10150e;border-color:var(--c1)}
+    #ticker-container{position:static;height:36px;background:#111918;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+    #ticker-label{background:var(--c1);color:#111;padding:0 18px;font-size:10px}
+    .ticker-item{font-size:12px}
+    #desk-intro{padding:26px clamp(16px,3vw,42px) 20px;display:flex;align-items:end;justify-content:space-between;gap:18px}
+    .eyebrow{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--c2);font-weight:800;margin-bottom:9px}
+    #desk-intro h2{font-size:clamp(25px,3vw,36px);letter-spacing:-.055em;font-weight:720;line-height:1.08}
+    #desk-intro p{color:var(--dim);font-size:13px;margin-top:9px}
+    .desk-live{display:flex;align-items:center;gap:8px;color:var(--dim);font-size:11px;white-space:nowrap}
+    .desk-live:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c1);box-shadow:0 0 12px #b8f36b}
+    #desk-shell{display:grid;grid-template-columns:190px minmax(0,1fr) 245px;gap:18px;padding:0 clamp(16px,3vw,42px) 50px;align-items:start}
+    .desk-rail{background:rgba(16,22,23,.76);border:1px solid var(--border);border-radius:14px;padding:16px;min-width:0}
+    .rail-heading{font-size:10px;text-transform:uppercase;letter-spacing:.15em;color:var(--dim);font-weight:800;margin-bottom:13px}
+    .rail-link{display:flex;align-items:center;justify-content:space-between;padding:9px 10px;border-radius:8px;color:#bdc9c3;text-decoration:none;font-size:12px;margin:2px 0;cursor:pointer}
+    .rail-link:hover,.rail-link.active{background:#1b2925;color:var(--c1)}
+    .rail-count{font-size:10px;color:var(--dim)}
+    .rail-divider{height:1px;background:var(--border);margin:15px 0}
+    .rail-stat{display:flex;justify-content:space-between;gap:10px;font-size:11px;color:var(--dim);padding:7px 0}
+    .rail-stat strong{color:var(--text);font-size:13px}
+    .trend-item{font-size:12px;line-height:1.45;color:#d5dfd9;padding:9px 0;border-bottom:1px solid var(--border)}
+    .trend-item:last-child{border:0}
+    .trend-item span{display:block;color:var(--dim);font-size:10px;margin-top:3px}
+    .desk-center{min-width:0}
+    .feed{padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+    .card{background:linear-gradient(145deg,#141d1e,#101617);border:1px solid #263330;border-radius:12px;padding:16px;min-width:0;box-shadow:0 5px 20px rgba(0,0,0,.12);transition:border-color .18s,transform .18s}
+    .card:hover{transform:translateY(-2px);border-color:#607d63}
+    .card-header{font-size:10px;gap:8px;margin-bottom:12px}
+    .favicon{width:16px;height:16px;border-radius:4px}
+    .source{color:#c7d4cd;font-weight:700}
+    .title{font-size:14px;line-height:1.55;font-weight:620;letter-spacing:-.02em}
+    .card-footer{margin-top:14px;padding-top:9px}
+    .action-btn{font-size:14px}
+    .read{opacity:.58}
+    .status{grid-column:1/-1;background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:28px}
+    .weather-popup{background:var(--panel2);border-color:var(--border);color:var(--text)}
+    .refresh-indicator{background:var(--panel2);border-color:var(--c1)}
+    .notification-toast{background:var(--c1);box-shadow:none}
+    @media(max-width:1120px){#desk-shell{grid-template-columns:165px minmax(0,1fr)}#desk-right{display:none}}
+    @media(max-width:760px){#desk-shell{display:block;padding:0 14px 36px}#desk-left{display:none}#desk-intro{padding:22px 16px 16px}.feed{grid-template-columns:1fr}#top-bar{gap:10px;flex-wrap:wrap}#ddg-search{min-width:0;flex:1}#ddg-search input{width:100%}.filter-chips{padding:4px 14px 14px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
   </style>
 </head>
 
@@ -859,6 +913,34 @@
       document.getElementById("feed").innerHTML = "";
       window.scrollTo({ top: 0, behavior: 'smooth' });
       renderBatch();
+    }
+
+    function updateDeskPanels() {
+      const total = ITEMS.length;
+      const unread = ITEMS.filter(item => !isRead(item.link)).length;
+      const count = document.getElementById('desk-total');
+      if (count) count.textContent = total.toLocaleString();
+      const unreadNode = document.getElementById('desk-unread');
+      if (unreadNode) unreadNode.textContent = unread.toLocaleString();
+      const allNode = document.getElementById('count-all');
+      if (allNode) allNode.textContent = total.toLocaleString();
+      const bookmarkNode = document.getElementById('count-bookmarks');
+      if (bookmarkNode) {
+        try { bookmarkNode.textContent = JSON.parse(localStorage.getItem('bookmarks') || '[]').length; }
+        catch { bookmarkNode.textContent = '0'; }
+      }
+      const trendNode = document.getElementById('desk-trends');
+      if (trendNode) {
+        const words = new Map();
+        ITEMS.slice(0, 120).forEach(item => {
+          const title = String(item.title || '');
+          title.toLowerCase().match(/[a-z][a-z0-9-]{3,}/g)?.forEach(word => {
+            if (!['this','that','with','from','have','will','your','about','after','what','when','over','into','more','than','says','their','they','been','were','could','would'].includes(word)) words.set(word, (words.get(word)||0)+1);
+          });
+        });
+        const top = [...words.entries()].sort((a,b)=>b[1]-a[1]).slice(0,5);
+        trendNode.innerHTML = top.length ? top.map(([word,n]) => '<div class="trend-item">#'+word.replace(/[^a-z0-9-]/g,'')+'<span>'+n+' related headlines</span></div>').join('') : '<div class="trend-item">No trends yet</div>';
+      }
     }
 
     function renderBatch() {
