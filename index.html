@@ -871,6 +871,7 @@
     function markAsRead(link) {
       readArticles.add(link);
       localStorage.setItem('readArticles', JSON.stringify([...readArticles]));
+      if (typeof updateDeskPanels === 'function') updateDeskPanels();
     }
 
     function isRead(link) {
@@ -1395,6 +1396,7 @@
         document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
         e.target.classList.add('active');
         currentCategory = e.target.dataset.category || 'all';
+        document.querySelectorAll('[data-desk-filter]').forEach(node => node.classList.toggle('active', node.dataset.deskFilter === currentCategory));
         filterItems();
       });
     });
