@@ -763,11 +763,41 @@
   <!-- NOTIFICATION TOAST -->
   <div class="notification-toast" id="notification-toast" role="alert" aria-live="assertive"></div>
 
-  <!-- FEED -->
-  <main class="feed" id="feed" role="main" aria-label="News Feed">
-    <div class="status">Initializing stream...</div>
-  </main>
-
+  <section id="desk-intro" aria-labelledby="desk-title">
+    <div><div class="eyebrow">SYSLOG / INTELLIGENCE DESK</div><h2 id="desk-title">The signal, without the noise.</h2><p>Live coverage across technology, security, science and the wider world.</p></div>
+    <div class="desk-live">LIVE MONITORING</div>
+  </section>
+  <div id="desk-shell">
+    <aside class="desk-rail" id="desk-left" aria-label="Desk navigation">
+      <div class="rail-heading">Your desk</div>
+      <a class="rail-link active" href="#" data-desk-filter="all">All coverage <span class="rail-count" id="count-all">—</span></a>
+      <a class="rail-link" href="#" data-desk-filter="tech">Technology</a>
+      <a class="rail-link" href="#" data-desk-filter="cyber">Cybersecurity</a>
+      <a class="rail-link" href="#" data-desk-filter="hacker">Community</a>
+      <a class="rail-link" href="#" data-desk-filter="gaming">Gaming</a>
+      <a class="rail-link" href="#" data-desk-filter="science">Science</a>
+      <a class="rail-link" href="#" data-desk-filter="space">Space</a>
+      <div class="rail-divider"></div><div class="rail-heading">Reading desk</div>
+      <a class="rail-link" href="#" id="desk-bookmarks">Bookmarks <span class="rail-count" id="count-bookmarks">0</span></a>
+      <a class="rail-link" href="#" id="desk-history">Reading history</a>
+      <div class="rail-divider"></div>
+      <div class="rail-stat"><span>Stories loaded</span><strong id="desk-total">—</strong></div>
+      <div class="rail-stat"><span>Unread</span><strong id="desk-unread">—</strong></div>
+    </aside>
+    <section class="desk-center" aria-label="News coverage">
+      <main class="feed" id="feed" role="main" aria-label="News Feed"><div class="status">Initializing stream...</div></main>
+    </section>
+    <aside class="desk-rail" id="desk-right" aria-label="Coverage intelligence">
+      <div class="rail-heading">Trending signals</div><div id="desk-trends"><div class="trend-item">Scanning incoming coverage…</div></div>
+      <div class="rail-divider"></div><div class="rail-heading">Desk status</div>
+      <div class="rail-stat"><span>Feed status</span><strong style="color:var(--c1)">Connected</strong></div>
+      <div class="rail-stat"><span>Refresh cycle</span><strong>5 min</strong></div>
+      <div class="rail-stat"><span>Source mode</span><strong>RSS</strong></div>
+      <div class="rail-divider"></div><div class="rail-heading">Local conditions</div>
+      <div class="rail-stat"><span>Weather</span><strong>On request</strong></div>
+      <p style="font-size:10px;line-height:1.5;color:var(--dim);margin-top:8px">Use the weather control in the header to view local conditions.</p>
+    </aside>
+  </div>
   <div id="scroll-sentinel" aria-hidden="true"></div>
 
   <script>
