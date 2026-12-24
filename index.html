@@ -724,12 +724,16 @@
     <button class="chip" data-category="gaming">Gaming</button>
     <button class="chip" data-category="space">Space</button>
     <button class="chip" data-category="science">Science</button>
+    <button class="chip" data-category="ai">AI</button>
+    <button class="chip" data-category="business">Business</button>
+    <button class="chip" data-category="world">World</button>
+    <button class="chip" data-category="reddit">Community</button>
     <button class="chip" id="mark-all-read" style="margin-left: auto; border-color: var(--c1);">Mark All Read</button>
   </nav>
 
   <!-- TICKER -->
-  <aside id="ticker-container" aria-live="off" aria-label="Sports Ticker">
-    <div id="ticker-label">LIVE</div>
+  <aside id="ticker-container" aria-live="off" aria-label="Latest coverage ticker">
+    <div id="ticker-label">SIGNAL</div>
     <div id="ticker-content">
       <!-- Ticker items will be populated by JavaScript -->
     </div>
@@ -1264,55 +1268,19 @@
     // Ticker - loads ONLY sports scores/news from data.json with clickable links
     async function initTicker() {
       const ticker = document.getElementById("ticker-content");
-
       try {
         const res = await fetch("./data.json?t=" + Date.now());
+        if (!res.ok) throw new Error("Unable to load latest coverage");
         const data = await res.json();
-
-        // Use configured sports categories
-        const sportsCategories = CONFIG.SPORTS_CATEGORIES;
-        const gamblingRegex = /\b(odds|betting|draftkings|fanduel|betmgm|caesars|picks|parlay|wager|bet|bets|sportsbook|moneyline|over\/under|spread)\b/i;
-        
-        if (!data || !data.items || data.items.length === 0) {
-          ticker.innerHTML = '<span class="ticker-item">No updates available</span>'.repeat(3);
-          return;
-        }
-
-        let sportsItems = data.items
-          .filter(item => sportsCategories.includes(item.category?.toLowerCase()));
-        
-        // Apply gambling filter if enabled
-        if (CONFIG.FILTER_GAMBLING) {
-          sportsItems = sportsItems.filter(item => !gamblingRegex.test(item.title));
-        }
-
-        // If no sports items, show message
-        if (sportsItems.length === 0) {
-          ticker.innerHTML = '<span class="ticker-item">No sports updates available</span>'.repeat(3);
-          return;
-        }
-
-        // Duplicate items for seamless loop
-        const allItems = [...sportsItems, ...sportsItems];
-
-        ticker.innerHTML = allItems
-          .map(item => `<a href="${item.link}" target="_blank" rel="noopener noreferrer" class="ticker-item" title="${item.title}">${item.title}</a>`)
-          .join("");
-        
-        // Dynamically set animation duration based on content length and config speed
-        const speedMultiplier = (CONFIG.TICKER_SPEED || 40) / 20; // Base: 40s per 20 items
-        const duration = Math.max(20, sportsItems.length * speedMultiplier);
-        ticker.style.animationDuration = `${duration}s`;
-
-        if (CONFIG.DEBUG_MODE) console.log(`Ticker loaded with ${sportsItems.length} sports items`);
-      } catch (e) {
-        console.warn('Ticker load failed:', e);
-        // Fallback to sample sports items if data.json fails
-        ticker.innerHTML = `
-          <span class="ticker-item">NBA playoff winners and losers: Knicks overwhelm 76ers</span>
-          <span class="ticker-item">2026 NBA playoff bracket: Schedule, matchups with second round underway</span>
-          <span class="ticker-item">Jaylen Brown hasn't shared 'frustrations' with Celtics</span>
-        `.repeat(2);
+        const items = (data.items || []).filter(item => item && item.title && item.link)
+          .sort((a, b) => (b.timestamp || 0) - (a.timestamp || 0)).slice(0, 12);
+        if (!items.length) { ticker.innerHTML = '<span class="ticker-item">No live coverage available</span>'.repeat(2); return; }
+        const escapeHTML = value => String(value).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+        ticker.innerHTML = [...items, ...items].map(item => '<a href="' + encodeURI(item.link) + '" target="_blank" rel="noopener noreferrer" class="ticker-item" title="' + escapeHTML(item.title) + '">' + escapeHTML(item.title) + '</a>').join("");
+        ticker.style.animationDuration = Math.max(35, items.length * 5) + "s";
+      } catch (error) {
+        console.warn("Ticker load failed:", error);
+        ticker.innerHTML = '<span class="ticker-item">Latest coverage will appear when the feed is available</span>'.repeat(2);
       }
     }
 
