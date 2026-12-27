@@ -1,6 +1,55 @@
 {
-  "last_updated": 1798399471,
+  "last_updated": 1798414078,
   "items": [
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1798409700
+    },
+    {
+      "title": "Tired of doomscrolling? Try these apps instead",
+      "link": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1798408800
+    },
+    {
+      "title": "Doja Cat Apologizes to Square Enix After Unleashing String of Posts Calling Studio 'Pathetic'",
+      "link": "https://www.ign.com/articles/doja-cat-apologizes-to-square-enix-after-unleashing-string-of-posts-calling-studio-pathetic",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1798407761
+    },
+    {
+      "title": "NBA rumors: Knicks target backup center, Warriors' waiting game, plus latest on DeMar DeRozan's Nuggets future",
+      "link": "https://www.cbssports.com/nba/news/nba-trade-rumors-knicks-warriors-nuggets-demar-derozan/",
+      "source": "CBSSPORTS",
+      "category": "nba",
+      "timestamp": 1798405810
+    },
+    {
+      "title": "Elizabeth Holmes has a new legal team",
+      "link": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1798404397
+    },
+    {
+      "title": "Avengers: Doomsday Keeps Top Spot in Theaters at $1.5 Billion Total but Falls Behind Spider-Man in Weekend 2 at the Box Office",
+      "link": "https://www.ign.com/articles/avengers-doomsday-keeps-top-spot-in-theaters-at-15-billion-total-but-falls-behind-spider-man-in-weekend-2-at-the-box-office",
+      "source": "IGN",
+      "category": "gaming",
+      "timestamp": 1798403231
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
+      "timestamp": 1798399942
+    },
     {
       "title": "Robert Downey Jr. Posts Doctor Doom's Christmas List, and Now Fans Think They Know Avengers: Secret Wars' Cast",
       "link": "https://www.ign.com/articles/robert-downey-jr-posts-doctor-dooms-christmas-list-and-now-fans-think-they-know-avengers-secret-wars-cast",
@@ -156,17 +205,17 @@
       "timestamp": 1798302411
     },
     {
-      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-      "link": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1798300800
-    },
-    {
       "title": "January full moon 2027: When, where and how to see the Wolf Moon",
       "link": "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon",
       "source": "SPACE",
       "category": "space",
+      "timestamp": 1798300800
+    },
+    {
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "link": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+      "source": "TECHCRUNCH",
+      "category": "tech",
       "timestamp": 1798300800
     },
     {
@@ -429,20 +478,6 @@
       "timestamp": 1798134053
     },
     {
-      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1798130282
-    },
-    {
-      "title": "Why tech made us feel insane this year",
-      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1798128088
-    },
-    {
       "title": "My favorite 'Christmas Star' is back, but why is it flashing red and blue?",
       "link": "https://www.space.com/stargazing/my-favorite-christmas-star-is-back-but-why-is-it-flashing-red-and-blue",
       "source": "SPACE",
@@ -450,25 +485,11 @@
       "timestamp": 1798128000
     },
     {
-      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-      "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1798126817
-    },
-    {
       "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
       "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
       "source": "ARSTECHNICA",
       "category": "hacker",
       "timestamp": 1798124423
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TECHCRUNCH",
-      "category": "tech",
-      "timestamp": 1798124400
     },
     {
       "title": "OpenAI Shares Full Report on Its Rogue AI Agents, Including Images From Their Video Game 'Wedding'",
@@ -576,13 +597,6 @@
       "timestamp": 1798059650
     },
     {
-      "title": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
-      "link": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/",
-      "source": "CBSSPORTS",
-      "category": "nba",
-      "timestamp": 1798059644
-    },
-    {
       "title": "For the Next WoW Raid, Team Liquid Raid Leader Describes How He's Using AI to Prepare for the Race to World First",
       "link": "https://www.ign.com/articles/five-time-race-to-world-first-champion-details-how-hes-using-ai-for-wow-raiding",
       "source": "IGN",
@@ -595,20 +609,6 @@
       "source": "IGN",
       "category": "gaming",
       "timestamp": 1798058725
-    },
-    {
-      "title": "Lucia Actress Manni L. Perez Reprises GTA 6 Role in Newly Released Travis Scott Music Video",
-      "link": "https://www.ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1798058443
-    },
-    {
-      "title": "Obsession Director Curry Barker's Next Movie, Anything But Ghosts, Has a Hilarious Easter Egg in Its First Trailer",
-      "link": "https://www.ign.com/articles/obsession-director-curry-barkers-next-movie-anything-but-ghosts-has-a-hilarious-easter-egg-in-its-first-trailer",
-      "source": "IGN",
-      "category": "gaming",
-      "timestamp": 1798055149
     },
     {
       "title": "One of the most intricate planetary missions ever stung by its own complexity",
