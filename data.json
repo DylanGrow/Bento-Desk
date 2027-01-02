@@ -1,6 +1,13 @@
 {
-  "last_updated": 1798828939,
+  "last_updated": 1798849607,
   "items": [
+    {
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "source": "ARSTECHNICA",
+      "category": "hacker",
+      "timestamp": 1798830110
+    },
     {
       "title": "How to regain control of your feed if you’re sticking with social media",
       "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
@@ -51,15 +58,15 @@
       "timestamp": 1798819660
     },
     {
-      "title": "Venus, Mars and Jupiter put on a show this January — here's when to see them",
-      "link": "https://www.space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them",
+      "title": "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
+      "link": "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027",
       "source": "SPACE",
       "category": "space",
       "timestamp": 1798819200
     },
     {
-      "title": "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
-      "link": "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027",
+      "title": "Venus, Mars and Jupiter put on a show this January — here's when to see them",
+      "link": "https://www.space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them",
       "source": "SPACE",
       "category": "space",
       "timestamp": 1798819200
@@ -658,13 +665,6 @@
       "source": "ARSTECHNICA",
       "category": "hacker",
       "timestamp": 1798545615
-    },
-    {
-      "title": "Trump's attempts to prop up coal aren't working",
-      "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
-      "source": "ARSTECHNICA",
-      "category": "hacker",
-      "timestamp": 1798491964
     }
   ]
 }
